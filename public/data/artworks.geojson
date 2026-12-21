@@ -1,0 +1,5755 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.62736,
+          -3.351125
+        ]
+      },
+      "properties": {
+        "id": "BS-002",
+        "name": "Gerbang Batas Kota Banjarmasin",
+        "alternativeName": "",
+        "category": "Bangunan Gapura",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl A. Yani",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Dalam",
+        "accessibility": "Terlihat dengan jelas sembari memasuki wilayah kota Banjarmasin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.622973,
+          -3.3448341
+        ]
+      },
+      "properties": {
+        "id": "BS-003",
+        "name": "Kursi Kota",
+        "alternativeName": "",
+        "category": "Street Furniture",
+        "creator": "",
+        "year": "",
+        "material": "Besi, Kayu",
+        "technique": "",
+        "description": "Kursi berkayu putih dengan gagang besi \"emas\".",
+        "address": "Sepanjang Jl. A. Yani",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Dalam",
+        "accessibility": "Bisa diduduki oleh publik"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6230837,
+          -3.3447218
+        ]
+      },
+      "properties": {
+        "id": "BS-004",
+        "name": "Lampu Kota",
+        "alternativeName": "",
+        "category": "Street Furniture Seni Cahaya",
+        "creator": "",
+        "year": "",
+        "material": "Besi, Lampu, Cat",
+        "technique": "",
+        "description": "Sedikit menyerupai lampu di Malioboro, cat sudah mulai menunjukkan karat dari besinya.",
+        "address": "Sepanjang Jl. A. Yani",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Dalam",
+        "accessibility": "Mampu diakses secara langsung oleh publik"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.62276,
+          -3.3559083
+        ]
+      },
+      "properties": {
+        "id": "BS-007",
+        "name": "MURAL SDN PEMURUS DALAM 3",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "Mural meliputi keseluruhan dinding yang menghadap jalan. Menggambarkan tata krama dan pentingnya sekolah.",
+        "address": "Jl Darma Wangsa Raya RT 10 No 5",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Dalam",
+        "accessibility": "Dapat dilihat oleh siapapun, posisi berada di dinding luar sekolah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5860535,
+          -3.3328194
+        ]
+      },
+      "properties": {
+        "id": "BS-008",
+        "name": "Patung Wanita Duduk",
+        "alternativeName": "",
+        "category": "Land Art Instalasi",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Rantauan Darat",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Kelayan Selatan",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5876135,
+          -3.330928
+        ]
+      },
+      "properties": {
+        "id": "BS-009",
+        "name": "Gardu Listrik ANIEM 1",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Rantauan Ilir No 226",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pekauman",
+        "accessibility": "Bisa diakses siapapun"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6083917,
+          -3.34797
+        ]
+      },
+      "properties": {
+        "id": "BS-012",
+        "name": "Grafiti 2",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Dalam",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6084939,
+          -3.3480844
+        ]
+      },
+      "properties": {
+        "id": "BS-013",
+        "name": "GRAFITI 3 (A)",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Dalam",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.60952,
+          -3.3487317
+        ]
+      },
+      "properties": {
+        "id": "BS-014",
+        "name": "GRAFITI 3 (B)",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Dalam",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6077491,
+          -3.3476738
+        ]
+      },
+      "properties": {
+        "id": "BS-015",
+        "name": "Grafiti 4",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Dalam",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6085983,
+          -3.3477167
+        ]
+      },
+      "properties": {
+        "id": "BS-016",
+        "name": "Grafiti 6",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Dalam",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6078369,
+          -3.3475732
+        ]
+      },
+      "properties": {
+        "id": "BS-017",
+        "name": "Grafiti Rust 2",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Dalam",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6078459,
+          -3.3475837
+        ]
+      },
+      "properties": {
+        "id": "BS-018",
+        "name": "Grafiti BORZT",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Dalam",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6074316,
+          -3.3424049
+        ]
+      },
+      "properties": {
+        "id": "BS-019",
+        "name": "Grafiti 8",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Baru",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.611178,
+          -3.3338526
+        ]
+      },
+      "properties": {
+        "id": "BS-020",
+        "name": "Grafiti 7",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Baru",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6105457,
+          -3.3343011
+        ]
+      },
+      "properties": {
+        "id": "BS-021",
+        "name": "Grafiti 9",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Baru",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6094731,
+          -3.3347181
+        ]
+      },
+      "properties": {
+        "id": "BS-022",
+        "name": "Grafiti 10",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Baru",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6093925,
+          -3.3347685
+        ]
+      },
+      "properties": {
+        "id": "BS-023",
+        "name": "Grafiti 11",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Baru",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6094762,
+          -3.3347865
+        ]
+      },
+      "properties": {
+        "id": "BS-024",
+        "name": "Grafiti 12",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Baru",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6094407,
+          -3.334607
+        ]
+      },
+      "properties": {
+        "id": "BS-025",
+        "name": "Grafiti 13",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Selatan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Pemurus Baru",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5926139,
+          -3.3287585
+        ]
+      },
+      "properties": {
+        "id": "BS-026",
+        "name": "Museum Kota Banjarmasin",
+        "alternativeName": "Museum Kayuh Baimbai",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "",
+        "material": "Kayu dan beton",
+        "technique": "",
+        "description": "Rumah Banjar tipe Palimbangan terbuat dari kayu. (Tema/Muatan Simbolik: Rumah adat Banjar berisikan berbagai barang bersejarah).",
+        "address": "Jl Teluk Kelayan",
+        "district": "Banjarmasin Selatan",
+        "subdistrict": "Kelayan Barat",
+        "accessibility": "Terbatas, ada jam buka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5665639,
+          -3.3258421
+        ]
+      },
+      "properties": {
+        "id": "BB-001",
+        "name": "Museum Barito",
+        "alternativeName": "",
+        "category": "Instalasi Bangunan",
+        "creator": "",
+        "year": "2026",
+        "material": "",
+        "technique": "",
+        "description": "Area di taman yang menampilkan 2 alat berat, 1 mobil Land Cruiser, dan motor tua yang sudah tidak berfungsi. Masuk ke dalam lagi di bawah kanopi, ada beberapa alat lain.",
+        "address": "Museum Barito",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telaga Biru",
+        "accessibility": "Dapat dinikmati dan eksplor publik saat buka, tanpa biaya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5845689,
+          -3.3298301
+        ]
+      },
+      "properties": {
+        "id": "BB-002",
+        "name": "Graffiti COOK",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "Graffiti bertulisan \"COOK\" yang bersambung menjadi mata dan mahkota",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dilihat oleh siapapun"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5647291,
+          -3.3460138
+        ]
+      },
+      "properties": {
+        "id": "BB-003",
+        "name": "Makam Habib Basirih",
+        "alternativeName": "Kubah Basirih",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "1949",
+        "material": "Kayu, semen, besi",
+        "technique": "",
+        "description": "Kubah besi berdiri di posisi tertinggi, dengan gedung berwarna hijau dan putih. Lantai keramik hijau. Di dalam ada kuburan yang diteralis dan bertirai kuning.",
+        "address": "Jl Keramat No 13",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Basirih",
+        "accessibility": "Bisa dimasuki bahkan bis namun sulit bagi difabel untuk turun ke area ziarah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5840983,
+          -3.3299783
+        ]
+      },
+      "properties": {
+        "id": "BB-005",
+        "name": "Mural Slayer 2",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "Ilustrasi karakter seseorang dengan mata ditutup slayer hijau.",
+        "address": "Jl Teluk Tiram Darat",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5840414,
+          -3.3301623
+        ]
+      },
+      "properties": {
+        "id": "BB-006",
+        "name": "Mural BIG",
+        "alternativeName": "",
+        "category": "Grafiti Street",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "Tulisan \"BIG\" dengan warna pink dan sedikit aksen garis hitam.",
+        "address": "Jl Teluk Tiram Darat",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5841321,
+          -3.3300136
+        ]
+      },
+      "properties": {
+        "id": "BB-007",
+        "name": "Mural Pohon Terbakar",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Teluk Tiram Darat",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5890851,
+          -3.31013
+        ]
+      },
+      "properties": {
+        "id": "BB-008",
+        "name": "",
+        "alternativeName": "",
+        "category": "Grafiti",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat semprot",
+        "technique": "Semprot",
+        "description": "Grafiti throw-up bergaya gelembung berwarna merah cerah ini tergambar di atas pintu gulung logam baru berwarna perak metalik yang masih tersegel plastik pabrik. Di bagian atas coretan terdapat simbol menyerupai mahkota dengan tanda silang (\"X\" atau \"A\") serta pola garis siluet kota (skyline) di sisi kanan yang menandakan klaim teritorial pembuatnya. Secara keseluruhan, karya ini menunjukkan eksekusi cepat khas budaya jalanan sekaligus bentuk intervensi visual terhadap ruang komersial baru.",
+        "address": "Jl. S. Parman",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Belitung Utara",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5862333,
+          -3.3288683
+        ]
+      },
+      "properties": {
+        "id": "BB-009",
+        "name": "Mural Anak Memegang Tunas",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2026",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Seorang anak bermasker yang tampak sedih bersama seekor monyet dengan lingkungan mereka tampak berapi dan berkabut asap. Menggambarkan kondisi Kalsel di akhir 2026.",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dinikmati siapapun yg melalui jalan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5862333,
+          -3.3288683
+        ]
+      },
+      "properties": {
+        "id": "BB-010",
+        "name": "Mural RE Martadinata",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2026",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dinikmati siapapun yg melalui jalan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.587015,
+          -3.3120887
+        ]
+      },
+      "properties": {
+        "id": "BB-011",
+        "name": "Mural pemandangan 3 Dimensi",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Semen pasir mortal, kawat nyamuk/besi tulangan, cat tembok, semen putih/plamir, coating.",
+        "technique": "Hand Carving Mortar",
+        "description": "Relief dinding semen semi-timbul (3D) yang berada di area semi-terbuka berlantai mosaik ini menampilkan pemandangan alam berupa sungai dengan dua perahu tradisional, jembatan lengkung, gubuk kecil, jajaran tebing serta pegunungan berkabut, hingga relief pohon besar di sisi kanan dan anak tangga hitam di sisi kiri. Secara visual, komposisi lanskap bernuansa warna alam ini tampak terinspirasi dari gaya lukisan tradisional Shanshui (gunung dan air) yang secara umum kerap diasosiasikan dengan harapan akan ketenangan, kestabilan, pengayoman, serta kelancaran rezeki bagi penghuni hunian.",
+        "address": "Jl. Saka permai Gg. Muntazah 2",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Belitung Selatan",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5889817,
+          -3.3103417
+        ]
+      },
+      "properties": {
+        "id": "BB-013",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural Grafiti",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat semprot",
+        "technique": "Semprot",
+        "description": "Grafiti pada seng bergelombang cokelat kusam ini menggunakan tipografi gelembung (bubble letters) dua warna (hijau toska dan merah muda) dengan garis luar hitam-putih.",
+        "address": "Jl. S. Parman",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Belitung Selatan",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5888517,
+          -3.3100267
+        ]
+      },
+      "properties": {
+        "id": "BB-014",
+        "name": "",
+        "alternativeName": "",
+        "category": "Grafiti",
+        "creator": "Jeck",
+        "year": "2026",
+        "material": "Cat semprot",
+        "technique": "Semprot",
+        "description": "Grafiti throw-up vertikal hitam-putih pada pintu gulung (rolling door) abu-abu kusam yang sudah mengelupas ini menampilkan tipografi gelembung (bubble letters) berisikan isian putih tipis, garis luar (outline) hitam tebal, elemen dua lingkaran menyerupai mata di bagian tengah, tagging \"JECK\" di atas, angka \"26\" di bawah, serta menimpa lapisan grafiti lama berwarna biru-ungu.",
+        "address": "Jl. S. Parman",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Belitung Utara",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5862333,
+          -3.3288683
+        ]
+      },
+      "properties": {
+        "id": "BB-015",
+        "name": "Mural Membersihkan Bersama Bekantan",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2026",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Seorang wanita bersama seekor bekantan membersihkan air sungai bersama (Tema/Muatan Simbolik: Menjaga kebersihan alam).",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dinikmati siapapun yg melalui jalan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5862333,
+          -3.3288683
+        ]
+      },
+      "properties": {
+        "id": "BB-016",
+        "name": "Mural Wanita Bermasker",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2026",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Seorang wanit menatap entah ke mana dengan latar belakang Siring Tendean dan beberapa gambaran orang-orang yang membersihkan alam dan menanamkan kembali pohon. Menjaga lingkungan.",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dinikmati siapapun yg melalui jalan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5862333,
+          -3.3288683
+        ]
+      },
+      "properties": {
+        "id": "BB-017",
+        "name": "Mural Bekantan Tabung Oksigen",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2026",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Seekor orang utan yang menatap lingkungannya dengan tabung oksigen berisikan tanaman yang tersisa sementara sekitarnya terbakar. Karhutla dan nyawa satwa.",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dinikmati siapapun yg melalui jalan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5862333,
+          -3.3288683
+        ]
+      },
+      "properties": {
+        "id": "BB-018",
+        "name": "Mural Stop Karhutla",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2026",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Seorang anak memegang papan meminta dihentikannya pembakaran hutan dan lahan. Di belakangnya tampak ibu tua yang bermasker dan seorang pemadam kebakaran yang terdampak. Karhutla.",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dinikmati siapapun yg melalui jalan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5862333,
+          -3.3288683
+        ]
+      },
+      "properties": {
+        "id": "BB-019",
+        "name": "Mural Ayo Jaga Alam Bersama",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2026",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Perbandingan hutan dan lahan yang terbakar dengan yang dijaga dengan baik beserta ajakan untuk menjaga alam bersama. Karhutla.",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dinikmati siapapun yg melalui jalan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5862333,
+          -3.3288683
+        ]
+      },
+      "properties": {
+        "id": "BB-020",
+        "name": "Mural Peri Alam",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2026",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Seorang peri yang tampak menikmati diri santai di antara alam. Mencintai Alam.",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dinikmati siapapun yg melalui jalan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5862333,
+          -3.3288683
+        ]
+      },
+      "properties": {
+        "id": "BB-021",
+        "name": "Mural Pasukan Oren",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2026",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Koordinator beserta beberapa pasukan oren tampak bekerja. Pengelolaan Kebersihan Kota.",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dinikmati siapapun yg melalui jalan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5862333,
+          -3.3288683
+        ]
+      },
+      "properties": {
+        "id": "BB-022",
+        "name": "Mural Baca!",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Muralkrisnara",
+        "year": "2026",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Sebuah mata di otak bagai melambangkan akal sehat untuk menjaga lingkungan yang digambarkam dengan kupu-kupu, bekantan, dan lingkungan yang hijau. Membaca Literasi Alam",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dinikmati siapapun yg melalui jalan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5862333,
+          -3.3288683
+        ]
+      },
+      "properties": {
+        "id": "BB-023",
+        "name": "Mural Reboisasi",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Hartono",
+        "year": "2026",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Tampak sekelompok orang yang berpasrtisipasi dalam pengelolaan sampah, di latar terlihat tangn yang sedang menanam ulang pohon. Reboisasi dan Pengelolaan Sampah",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dinikmati siapapun yg melalui jalan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5862333,
+          -3.3288683
+        ]
+      },
+      "properties": {
+        "id": "BB-024",
+        "name": "Mural Cinta Banjarmasin",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2026",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Sebuah pohon berada di tengah-tengah, di latarnya terlihat berbagai rumah tradisional Banjar dengan beberapa tipografi menyatakan jatuh cinta dengan Banjarmasin berarti mencintai sejarahnya pula. Mencintai Sejarah Banjar",
+        "address": "Jl RE Martadinata",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Telawang",
+        "accessibility": "Dapat dinikmati siapapun yg melalui jalan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.58897,
+          -3.310055
+        ]
+      },
+      "properties": {
+        "id": "BB-025",
+        "name": "",
+        "alternativeName": "",
+        "category": "Grafiti",
+        "creator": "",
+        "year": "2021",
+        "material": "Cat semprot",
+        "technique": "Semprot",
+        "description": "Grafiti cat semprot hitam pada pintu gulung (rolling door) logam abu-abu perak ini terdiri dari tipografi bubble/blok utama yang dibingkai garis kotak vertikal dengan angka \"21\" di bagian atas dan \"406\" di bagian bawah, serta dilengkapi tagging vertikal bergaya handstyle di sisi kanan. Secara fungsional, komposisi ini merepresentasikan klaim ruang ekspresi melalui bingkai teritorial, pencatatan waktu pembuatan (tahun 2021), serta penandaan identitas kelompok atau kode wilayah (crew) di ruang publik.",
+        "address": "Jl. S. Parman",
+        "district": "Banjarmasin Barat",
+        "subdistrict": "Belitung Utara",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6105533,
+          -3.3058633
+        ]
+      },
+      "properties": {
+        "id": "BT-002",
+        "name": "Mural Laponda: Pizzanya Urang Banua",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "",
+        "year": "",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Menggambarkan berbagai macam makanan, terutama pizza dan bahannya beserta nama-namanya.",
+        "address": "Jl Pangeran Hidayatullah No. 36",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Benua Anyar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-003",
+        "name": "Mural Pangeran Antasari",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Lukisan Pangeran Antasari dengan informasi mengenai beliau. (Tema/Muatan Simbolik: Pahlawan asli Kalsel; Pangeran Antasari).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6107767,
+          -3.324975
+        ]
+      },
+      "properties": {
+        "id": "BT-004",
+        "name": "Grafiti Jl Manggis 1",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Manggis No 27",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Kebun Bunga",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6108667,
+          -3.3249817
+        ]
+      },
+      "properties": {
+        "id": "BT-005",
+        "name": "Grafiti Jl Manggis 2",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Manggis No. 27",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Kebun Bunga",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6108229,
+          -3.3250583
+        ]
+      },
+      "properties": {
+        "id": "BT-006",
+        "name": "Grafiti Jl Manggis 3",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Manggis No 27",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Kebun Bunga",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6171333,
+          -3.3281683
+        ]
+      },
+      "properties": {
+        "id": "BT-007",
+        "name": "Grafiti Rust 2",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl H. Mahat Kasan",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Kuripan",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6133108,
+          -3.3321797
+        ]
+      },
+      "properties": {
+        "id": "BT-010",
+        "name": "Mural Flyover 3",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "",
+        "year": "2022",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Flyover Gatot Subroto",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6133041,
+          -3.3322042
+        ]
+      },
+      "properties": {
+        "id": "BT-011",
+        "name": "Mural Flyover 4",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "",
+        "year": "2022",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Flyover Gatot Subroto",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6132841,
+          -3.3320496
+        ]
+      },
+      "properties": {
+        "id": "BT-012",
+        "name": "Mural Flyover 5",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "",
+        "year": "2022",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Flyover Gatot Subroto",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6133574,
+          -3.3320229
+        ]
+      },
+      "properties": {
+        "id": "BT-013",
+        "name": "Mural Flyover 6",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "",
+        "year": "2022",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Flyover Gatot Subroto",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.613341,
+          -3.3319616
+        ]
+      },
+      "properties": {
+        "id": "BT-014",
+        "name": "Mural Flyover 7",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "",
+        "year": "2022",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Flyover Gatot Subroto",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6133334,
+          -3.3320501
+        ]
+      },
+      "properties": {
+        "id": "BT-015",
+        "name": "Mural Flyover 8",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "",
+        "year": "2022",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Flyover Gatot Subroto",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102567,
+          -3.3064692
+        ]
+      },
+      "properties": {
+        "id": "BT-017",
+        "name": "Makam Datu Amin",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Lkr. Dalam Utara",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Benua Anyar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6132834,
+          -3.3315893
+        ]
+      },
+      "properties": {
+        "id": "BT-018",
+        "name": "Mural Flyover 2",
+        "alternativeName": "",
+        "category": "Street Art Mural",
+        "creator": "",
+        "year": "2022",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Flyover Gatot Subroto",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6110833,
+          -3.3131483
+        ]
+      },
+      "properties": {
+        "id": "BT-019",
+        "name": "Tugu 9 November",
+        "alternativeName": "",
+        "category": "Tugu",
+        "creator": "",
+        "year": "1950",
+        "material": "Beton",
+        "technique": "Relief",
+        "description": "",
+        "address": "Jl Kol. Soepirman No 36",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Benua Anyar",
+        "accessibility": "Pretty good"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102016,
+          -3.3047795
+        ]
+      },
+      "properties": {
+        "id": "BT-020",
+        "name": "Lukisan Aerial Culinair Lashira",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "M Syihab",
+        "year": "2023",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Benua Anyar",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Benua Anyar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6068767,
+          -3.3264933
+        ]
+      },
+      "properties": {
+        "id": "BT-021",
+        "name": "Grafiti Depan Haliza",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl A. Yani No.KM.2",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Kuripan",
+        "accessibility": "Dapat dimasuki tanpa izin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6137748,
+          -3.3320271
+        ]
+      },
+      "properties": {
+        "id": "BT-022",
+        "name": "Mural Flyover 1",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "",
+        "year": "2022",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Flyover Gatot Subroto",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6056173,
+          -3.3277207
+        ]
+      },
+      "properties": {
+        "id": "BT-024",
+        "name": "Grafiti Kuning Raza",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Ratu Zaleha",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6054169,
+          -3.3276007
+        ]
+      },
+      "properties": {
+        "id": "BT-025",
+        "name": "Dinding Sasirangan Ratu Zaleha",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Ratu Zaleha",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6053404,
+          -3.3276236
+        ]
+      },
+      "properties": {
+        "id": "BT-026",
+        "name": "Grafiti 13",
+        "alternativeName": "",
+        "category": "Street Art Grafiti",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Ratu Zaleha",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.605353,
+          -3.327644
+        ]
+      },
+      "properties": {
+        "id": "BT-027",
+        "name": "Grafiti 14",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Ratu Zaleha",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6053893,
+          -3.3276385
+        ]
+      },
+      "properties": {
+        "id": "BT-028",
+        "name": "Grafiti 20",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Ratu Zaleha",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.611385,
+          -3.3362867
+        ]
+      },
+      "properties": {
+        "id": "BT-029",
+        "name": "Mural Dinding PAUD IT Pelita Hati",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Pak Rahmat",
+        "year": "2023",
+        "material": "",
+        "technique": "",
+        "description": "(Tema/Muatan Simbolik: Menggambarkan perilaku teladan bagi anak-anak).",
+        "address": "Jl. A. Yani Gg. Amanah No.RT 35 KM 4,5",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Pekapuran Raya",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6131901,
+          -3.3305517
+        ]
+      },
+      "properties": {
+        "id": "BT-030",
+        "name": "Mural Jukung Tambangan",
+        "alternativeName": "",
+        "category": "Mural Grafiti",
+        "creator": "",
+        "year": "2016",
+        "material": "Cat Semprot",
+        "technique": "",
+        "description": "Mural bergambar jukung tambangan di atas sungai, kala matahari terbenam, lengkap dengan pantun dari Ibnu Sina.",
+        "address": "Jl. A. Yani Km 4. (Banjarmasin Creative Hub)",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Kebun Bunga",
+        "accessibility": "Mudah baik untuk kendaraan roda 2 maupun roda 4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6132035,
+          -3.3305914
+        ]
+      },
+      "properties": {
+        "id": "BT-031",
+        "name": "Monumen Wirausaha Baru",
+        "alternativeName": "",
+        "category": "Tugu Grafiti",
+        "creator": "",
+        "year": "2020",
+        "material": "Beton & Cat Semprot",
+        "technique": "",
+        "description": "Monumen berbentuk jukung tambangan disertai grafiti.",
+        "address": "Jl. A. Yani KM. 4 (Banjarmasin Creative Hub)",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Kebun Bunga",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6083236,
+          -3.3273119
+        ]
+      },
+      "properties": {
+        "id": "BT-032",
+        "name": "Mural SURE!",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "",
+        "year": "",
+        "material": "Spray paint",
+        "technique": "Aerosol mural",
+        "description": "Mural tipografi SURE! berwarna hijau dan ungu.",
+        "address": "Jl Melati 1",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Kebun Bunga",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-033",
+        "name": "Mural Corak Sasirangan 4",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Corak Sasirangan berwarna hijau dan merah pada latarbelakang kuning. (Tema/Muatan Simbolik: Sasirangan).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102006,
+          -3.3051689
+        ]
+      },
+      "properties": {
+        "id": "BT-034",
+        "name": "Tempat Duduk RPTRA",
+        "alternativeName": "",
+        "category": "Street Furniture",
+        "creator": "",
+        "year": "",
+        "material": "Beton",
+        "technique": "",
+        "description": "Beton membulat dengan sekat-sekat dan satu yang berbentuk Y, ekor Y masuk ke tengah bulatan.",
+        "address": "RPTRA Banua Anyar",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Benua Anyar",
+        "accessibility": "Tutup saat bukan jam operasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6103049,
+          -3.3054819
+        ]
+      },
+      "properties": {
+        "id": "BT-035",
+        "name": "Instalasi Bunga",
+        "alternativeName": "",
+        "category": "Tugu Instalasi",
+        "creator": "",
+        "year": "",
+        "material": "Besi",
+        "technique": "",
+        "description": "Bunga multi warna.",
+        "address": "RPTRA Banua Anyar",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Benua Anyar",
+        "accessibility": "Ditutup pagar saat bukan jam operasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6133641,
+          -3.3310491
+        ]
+      },
+      "properties": {
+        "id": "BT-036",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "Cat Semprot",
+        "technique": "",
+        "description": "Mural warna-warni simetris.",
+        "address": "Jl. A. Yani. KM. 4",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Kebun Bunga",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6126891,
+          -3.3304531
+        ]
+      },
+      "properties": {
+        "id": "BT-037",
+        "name": "Mural Street Dakwah",
+        "alternativeName": "",
+        "category": "Mural Grafiti",
+        "creator": "Jeff",
+        "year": "2025",
+        "material": "Cat Semprot",
+        "technique": "",
+        "description": "Mural bergambar Pangeran Antasari memegang sebotol cat semprot.",
+        "address": "Jl. A. Yani. 4,2 (Kataco)",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Kebun Bunga",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6131714,
+          -3.3305472
+        ]
+      },
+      "properties": {
+        "id": "BT-038",
+        "name": "Mural BCH",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2020",
+        "material": "Cat Tembok",
+        "technique": "",
+        "description": "Mural bergambar karakter dengan ornamen khas Banjar disertai tulisan \"Banjarmasin\".",
+        "address": "Jl. A. Yani KM 4 (Banjarmasin Creative Hubl",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Kebun Bunga",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.605458,
+          -3.3277137
+        ]
+      },
+      "properties": {
+        "id": "BT-040",
+        "name": "Grafiti 14",
+        "alternativeName": "",
+        "category": "Street Art Grafiti",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Ratu Zaleha",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-041",
+        "name": "Mural Sasirangan",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Corak sasirangan biru di atas warna merah. (Tema/Muatan Simbolik: Corak sasirangan).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6103311,
+          -3.305539
+        ]
+      },
+      "properties": {
+        "id": "BT-042",
+        "name": "Panggung RPTRA Banua Anyar",
+        "alternativeName": "",
+        "category": "Bangunan Street Furniture",
+        "creator": "",
+        "year": "",
+        "material": "Beton",
+        "technique": "",
+        "description": "Panggung dengan berbagai warna merah, kuning, biru dan sebuah kompas atlas di tengah-tengahnya bidang berwarna biru.",
+        "address": "RPTRA Banua Anyar",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Benua Anyar",
+        "accessibility": "Ditutup saat bukan jam operasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-043",
+        "name": "Mural Tari Lirik Laran",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Gambar sepasang penari Tirik Laran dengan teks yang menjelaskan kesenian tersebut. (Tema/Muatan Simbolik: Tari Tirik Laran).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-044",
+        "name": "Mural Bapantulan",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Sekelompok orang sedang bapantulan beserta deskripsi kesenian tersebut. (Tema/Muatan Simbolik: Bapantulan).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-045",
+        "name": "Mural Baduku",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Sepasang anak bermain baduku. (Tema/Muatan Simbolik: Baduku).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-046",
+        "name": "Mural Tari Gintur",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Dua wanita menari Tari Gintur beserta deskripsi kesenian tersebut. (Tema/Muatan Simbolik: Tari Gintur).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-047",
+        "name": "Mural Sinoman",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "(Tema/Muatan Simbolik: Menggambarkan tradisi Banjar beserta deskripsi).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-048",
+        "name": "Mural Bagasing",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Seorang lelaki memainkan gasing dan gambar jelas spesifikasi gasing. (Tema/Muatan Simbolik: Bagasing).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-049",
+        "name": "Mural Wayang Gung",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Gambaran wayang Gung beserta deskripsinya. (Tema/Muatan Simbolik: Wayang Gung).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-050",
+        "name": "Mural Wayang Kulit Banjar",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Wayang kulit Banjar. (Tema/Muatan Simbolik Wayang Kulit Banjar).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-051",
+        "name": "Mural Bausung Pengantin",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Sepasang mempelai yang sedang diusung. (Tema/Muatan Simbolik: Tradisi Banjar Bausung Pengantin).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-052",
+        "name": "Mural Balogo",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Permainan tradisional Banjar, Balogo beserta deskripsinya. (Tema/Muatan Simbolik: Permainan tradisional Banjar, Balogo).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-053",
+        "name": "Mural Kurung-Kurung",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Dua orang sedang melakukan kurung-kurung dengan rumah Banjar tradisional terlihat di latar belakang. (Tema/Muatan Simbolik: Kurung-kurung).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-054",
+        "name": "Mural Corak Sasirangan 2",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Corak sasirangan berwarna biru. (Tema/Muatan Simbolik: Corak Sasirangan).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-055",
+        "name": "Mural Corak Sasirangan 3",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Corak Sasirangan biru tua dengan bagian tengah berwarna biru muda dan dibiarkan kosong. (Tema/Muatan Simbolik: Corak Sasirangan).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-056",
+        "name": "Mural Nalagaring",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Wayang Nalagaring beserta deskripsinya. (Tema/Muatan Simbolik: Wayang Nalagaring).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-057",
+        "name": "Mural Musik Panting",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Sekelompok orang sedang menampilkan musik panting. (Tema/Muatan Simbolik: Musik Panting).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-058",
+        "name": "Mural Kintung",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Dua orang lelaki menggunakan kintung. (Tema/Muatan Simbolik: Alat Tradisional Kintung).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-059",
+        "name": "Mural Bagandut",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Sepasang penampil bagandut. (Tema/Muatan Simbolik: Bagandut).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-060",
+        "name": "Mural Tari Radap Rahayu",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Sekelompok wanita menari Radap Rahayu beserta deskripsi nya. (Tema/Muatan Simbolik: Tari tradisional Banjar; Radap Rahayu).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-061",
+        "name": "Mural Baayun Maulid",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Seorang ibu yang sedang mengayun anaknya beserta deskripsi tradisi tersebut. (Tema/Muatan Simbolik: Tradisi Banjar Baayun Maulid).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-062",
+        "name": "Mural Kuriding",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Seorang lelaki memainkan kuriding beserta deskripsinya. (Tema/Muatan Simbolik: Alat musik tradisional Banjar).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-063",
+        "name": "Mural Bakuntau",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Seorang lelaki dengan seragam hitam-hitam menampilkan bakuntau beserta deskripsinya. (Tema/Muatan Simbolik: Seni bela diri tradisional Banjar).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-064",
+        "name": "Mural Kuda Gipang",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Seorang penampil Kuda Gipang dengan dekorasi dua kuda Gipang lainnya mengisi latar belakang beserta deskripsi keseniannya. (Tema/Muatan Simbolik: Kesenian tradisional Banjar).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-065",
+        "name": "Mural Tari Topeng",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Dua penari topeng beserta deskripsi keseniannya. (Tema/Muatan Simbolik: Tari tradisional).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-066",
+        "name": "Mural Mamanda",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Sekelompok orang menampilkan Mamanda beserta deskripsi keseniannya. (Tema/Muatan Simbolik: Teater tradisional Banjar).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-067",
+        "name": "Mural Baksa Kembang",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Seorang penari baksa kembang beserta deskripsi keseniannya. (Tema/Muatan Simbolik: Tari tradisional Banjar).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-068",
+        "name": "Mural Tandik Balian",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Sekelompok orang menampilkan tandik balian beserta deskripsi keseniannya. (Tema/Muatan Simbolik: Tradisi rakyat).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-069",
+        "name": "Mural Walikota Ibnu Sina",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Ibnu Sina beserta wakilnya, terdapat list nama-nama walikota sebelumnya di Banjarmasin. (Tema/Muatan Simbolik: Walikota Kota Banjarmasin dari tahun ke tahun).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-070",
+        "name": "Mural Balamut",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Seorang lelaki memainkan Balamut beserta deskripsi keseniannya. (Tema/Muatan Simbolik: Musik tradisional Banjar).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-071",
+        "name": "Mural Gubernur",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Portrait Paman Birin beserta wakilnya, terdapat list gubernur yang pernah menjabat untuk Prov. Kalsel. (Tema/Muatan Simbolik: Gubernur Prov. Kalsel).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6102018,
+          -3.3303325
+        ]
+      },
+      "properties": {
+        "id": "BT-072",
+        "name": "Mural Madihin",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Seniman Lokal",
+        "year": "2018",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Dua orang lelaki menampilkan Madihin beserta deskripsi keseniannya. (Tema/Muatan Simbolik: Musik tradisional).",
+        "address": "Jl Tunjung Maya",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Karang Mekar",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6297788,
+          -3.3459754
+        ]
+      },
+      "properties": {
+        "id": "BT-073",
+        "name": "Tugu Pramuka",
+        "alternativeName": "Tunas Kelapa",
+        "category": "Tugu",
+        "creator": "",
+        "year": "1980",
+        "material": "Semen",
+        "technique": "",
+        "description": "Tunas berwarna hijau.",
+        "address": "Jl Pramuka No.4",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Pemurus Luar",
+        "accessibility": "Bisa dilihat dan didekati oleh siapapun"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.597525,
+          -3.32743
+        ]
+      },
+      "properties": {
+        "id": "BT-074",
+        "name": "Taman Kota Bamara",
+        "alternativeName": "Monumen Kayuh Baimbai",
+        "category": "Tugu Bangunan",
+        "creator": "Misbach Tamrin",
+        "year": "1980",
+        "material": "Beton",
+        "technique": "Teknik pahat dan cetak cor",
+        "description": "Panel dinding relief figuratif (suasana Pasar Terapung dan aktivitas warga Banjar) berada di bawah dan videotron berdiri di atas pilar. (Tema/Muatan Simbolik: Relief yang menghiasi dinding monumen tersebut menggambarkan kehidupan sosial, budaya, serta semangat gotong royong (Kayuh Baimbai) masyarakat Banua).",
+        "address": "",
+        "district": "Banjarmasin Timur",
+        "subdistrict": "Pekapuran Raya",
+        "accessibility": "Mudah dilihat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.591102,
+          -3.3169211
+        ]
+      },
+      "properties": {
+        "id": "BTG-002",
+        "name": "Tugu Bekantan Mini",
+        "alternativeName": "",
+        "category": "Tugu",
+        "creator": "Hardo Wardoyo Suwarto",
+        "year": "1990",
+        "material": "Perunggu, cat hitam eksterior, beton (umpak).",
+        "technique": "Cor logam tidak langsung (lost-wax casting)",
+        "description": "Patung bekantan jantan dewasa skala 1:1 dalam posisi duduk bersila di atas umpak beton dengan satu tangan memegang lutut. Melambangkan identitas fauna endemik Kalsel, kesadaran konservasi alam, ketenangan, kewaspadaan, dan keteguhan budaya.",
+        "address": "Jl. AS Musaffa No.2, Antasan Besar, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70123. [1]",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5909205,
+          -3.3170833
+        ]
+      },
+      "properties": {
+        "id": "BTG-003",
+        "name": "Tugu Pohon Kasturi",
+        "alternativeName": "",
+        "category": "Tugu",
+        "creator": "Hardo Wardoyo",
+        "year": "1996",
+        "material": "Semen beton, besi tulangan, wire mesh, perunggu, cat eksterior.",
+        "technique": "lost-wax casting , konstruksi beton bertulang, direct carving , pengelasan, pengecatan polikrom.",
+        "description": "Replika pohon mangga kasturi polikrom (batang cokelat bertekstur kulit kayu, daun hijau rimbun, puluhan buah kasturi menggantung). Melambangkan flora identitas Kalsel yang telah punah di alam liar, kemakmuran, edukasi konservasi, dan keteguhan karakter masyarakat Banua.",
+        "address": "Jl. AS Musaffa No.2, Antasan Besar, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70123.",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5902397,
+          -3.3167468
+        ]
+      },
+      "properties": {
+        "id": "BTG-004",
+        "name": "Tugu Banjarmasin post",
+        "alternativeName": "",
+        "category": "Tugu Bangunan",
+        "creator": "HJ. Djok Mentaya, Yusran Aziddin, dan H. Gt. Rusdi Effendi AR",
+        "year": "1971",
+        "material": "Beton bertulang, semen plester, keramik/marmer abu-abu, pelat besi/logam.",
+        "technique": "Pondasi cerucuk galam, pengecoran beton bertulang, fabrikasi logam, plesteran dan finishing.",
+        "description": "Pilar tinggi berlapis keramik/marmer abu-abu dengan struktur atas melebar berornamen pelat logam logo Banjarmasin Post. Memadukan kearifan lokal Banjar dengan semangat pers dan penyebaran informasi.",
+        "address": "Jl.S.Parman kecamatan banjarmasin tengah kelurahan antasan besar",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5894175,
+          -3.3189687
+        ]
+      },
+      "properties": {
+        "id": "BTG-005",
+        "name": "Bundaran KB",
+        "alternativeName": "",
+        "category": "Bangunan Tugu",
+        "creator": "Ir. Anwar Fauzie",
+        "year": "1980",
+        "material": "Beton bertulang, keramik putih, besi, baja konstruksi, pelat aluminium/logam.",
+        "technique": "Pengecoran beton, pemasangan keramik, fabrikasi logam, pelapisan protektif.",
+        "description": "Tugu berarsitektur monumental era Orde Baru dengan bentuk geometris tegas di tengah bundaran jalan. Melambangkan perencanaan masa depan, keharmonisan keluarga, dan pengendalian pertumbuhan penduduk demi kesejahteraan masyarakat.",
+        "address": "Jl. S. Parman",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5890483,
+          -3.3236236
+        ]
+      },
+      "properties": {
+        "id": "BTG-006",
+        "name": "Tugu ikan kelabau",
+        "alternativeName": "Bundaran iwak kelabau",
+        "category": "Tugu Bangunan",
+        "creator": "Slamet",
+        "year": "2017",
+        "material": "Beton bertulang, semen plester.",
+        "technique": "direct carving",
+        "description": "Patung ikan kelabau raksasa dalam posisi dinamis condong ke atas. Merepresentasikan maskot resmi fauna Kota Banjarmasin, pelestarian ekosistem sungai, dan penguatan identitas lokal.",
+        "address": "Jl. M. T. Haryono",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5944032,
+          -3.3218023
+        ]
+      },
+      "properties": {
+        "id": "BTG-007",
+        "name": "Tugu Patung Bekantan",
+        "alternativeName": "Taman Maskot Bekantan",
+        "category": "Tugu",
+        "creator": "Hardo Wardoyo",
+        "year": "2015",
+        "material": "Logam perunggu (bronze)",
+        "technique": "",
+        "description": "Bekantan simbolik yang diletakkan di area taman kota.",
+        "address": "Kawasan Wisata Siring Menara Pandang, Jalan Kapten Pierre Tendean, Kelurahan Sungai Baru, Kecamatan Banjarmasin Tengah, Kota Banjarmasin, Provinsi Kalimantan Selatan (Kode Pos: 70122).",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Sungai Baru",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5882465,
+          -3.3230006
+        ]
+      },
+      "properties": {
+        "id": "BTG-008",
+        "name": "Tugu PKK",
+        "alternativeName": "",
+        "category": "Tugu Bangunan",
+        "creator": "Pemerintah daerah",
+        "year": "1980",
+        "material": "Beton bertulang, ubin granit abu-abu, semen cor dan plester, cat akrilik, cat metalik.",
+        "technique": "Cetak negatif, pahat timbul rendah (bas-relief), pengecatan semprot dan kuas. .",
+        "description": "Monumen vertikal era Orde Baru yang memadukan struktur geometris dengan panel bas-relief edukatif dan lambang PKK. Melambangkan ketahanan nasional melalui pemberdayaan dan kesejahteraan keluarga.",
+        "address": "Jl. Pangeran samudera",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5903279,
+          -3.3206316
+        ]
+      },
+      "properties": {
+        "id": "BTG-009",
+        "name": "Bundaran Merdeka Banjarmasin",
+        "alternativeName": "",
+        "category": "Tugu Bangunan",
+        "creator": "Misbach Tamrin",
+        "year": "1985",
+        "material": "Beton bertulang, semen plester, ornamen relief semen, cat eksterior.",
+        "technique": "Pengecoran beton, plesteran, pencetakan relief, pengecatan dasar (priming) dan pengecatan kontras.",
+        "description": "Pilar beton balok segi empat berwarna biru tua dengan ornamen tiga pasang relief belah ketupat (gagatas) putih bertumpuk. Melambangkan keteraturan kota modern, filosofi kain sasirangan, kemajuan bertahap, serta identitas kota sungai dan religiusitas.",
+        "address": "Jl. Merdeka",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5926201,
+          -3.3233033
+        ]
+      },
+      "properties": {
+        "id": "BTG-010",
+        "name": "Tugu Air Mancur Hasanuddin M",
+        "alternativeName": "Bundaran Koran",
+        "category": "Air Mancur",
+        "creator": "Tidak diketahui",
+        "year": "1980",
+        "material": "Beton bertulang, semen waterproofing, batu alam (andesit/granit), baja tahan karat (SUS 304), pipa PVC, cat eksterior, kaca temper, polikarbonat.",
+        "technique": "Konstruksi sipil hidrolik, pengecoran beton bertulang, plester dan acian, pelapisan waterproofing, instalasi mekanikal -elektrikal bawah air (IP68).",
+        "description": "Kolam bundar berlapis batu alam beremblem \"Banjarmasin Baiman\" dengan tugu tengah berbentuk lipatan koran putih berbingkai air mancur kipas. Mengenang sejarah Jl. Hasanuddin HM sebagai pusat pers/literasi tahun 1980–1990-an serta keterbukaan informasi.",
+        "address": "JL.Hasunuddin HM",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5961298,
+          -3.3229279
+        ]
+      },
+      "properties": {
+        "id": "BTG-011",
+        "name": "Monumen/Tugu Ketupat",
+        "alternativeName": "Kampung ketupat",
+        "category": "Tugu Bangunan",
+        "creator": "Nugroho",
+        "year": "2022",
+        "material": "Bambu apus (tali), bambu loksado, sirap bambu, anyaman bambu, baja.",
+        "technique": "Anyaman bambu, konstruksi pasak bambu, ikatan tali tradisional, sambungan baut baja tersembunyi.",
+        "description": "Arsitektur bertingkat berbahan susunan dan anyaman bambu dengan dinding melengkung menyerupai lambung kapal dan bentuk ketupat, dilengkapi papan tanda \"AMFITEATER\". Melambangkan identitas Sungai Baru sebagai sentra pengrajin ketupat sejak 1970-an, arsitektur hijau berkelanjutan, dan ruang ekspresi seni publik.",
+        "address": "Jl.Sungai baru",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Sungai Baru",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5933353,
+          -3.3174944
+        ]
+      },
+      "properties": {
+        "id": "BTG-015",
+        "name": "Rumah Anno Banjarmasin",
+        "alternativeName": "Perpustakaan kota banjarmasin",
+        "category": "Bangunan",
+        "creator": "Pemilik aset keluarga Kusdiono Kusumadjaja",
+        "year": "1925",
+        "material": "Kayu ulin, kayu galam, beton, kaca, cat/pernis kayu.",
+        "technique": "watun barasuk dan pasak ulin, pondasi cerucuk galam, papa n dinding vertikal, penyusunan atap sirap ulin.",
+        "description": "Rumah panggung kayu ulin dua lantai yang memadukan arsitektur vernakular Banjar dan gaya kolonial Eropa di tepi Sungai Martapura. Merepresentasikan akulturasi budaya, identitas masyarakat Banjar, dan adaptasi arsitektur ekologis lahan basah.",
+        "address": "Jl. Kapten piere tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5908089,
+          -3.3190829
+        ]
+      },
+      "properties": {
+        "id": "BTG-016",
+        "name": "Masjid Raya Sabilal Muhtadin",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "Ir. Achmad Noe'man",
+        "year": "1974",
+        "material": "Beton bertulang, baja struktural, batu marmer krem muda, lembaran aluminium kalcolor (kubah), kayu ulin, pelat tembaga, besi, mika.",
+        "technique": "Struktur rangka baja bentang lebar tanpa tiang tengah, pondasi tiang pancang dalam, roster, repousse.",
+        "description": "Masjid modern tropis berlapis marmer krem dengan kubah emas pipih menyerupai topi tanggui dan 5 menara (menara utama setinggi 45 m). Menyimbolkan 5 Rukun Islam, kemerdekaan RI 1945, kearifan lokal Banjar, dan kelapangan \"jalan petunjuk\" tanpa sekat kolom tengah.",
+        "address": "Jl. Jenderal Sudirman",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5919855,
+          -3.3192057
+        ]
+      },
+      "properties": {
+        "id": "BTG-017",
+        "name": "Air mancur Masjid Raya Sabilal Muhtadin",
+        "alternativeName": "",
+        "category": "Air Mancur",
+        "creator": "Ir. Achmad Noe'man",
+        "year": "1974",
+        "material": "Beton bertulang, semen waterproofing, batu marmer krem muda, kayu galam/mini pile, pipa PVC, kuningan/baja tahan karat (nozzle).",
+        "technique": "Pondasi cerucuk galam/mini pile, pengecoran beton kedap air, pemasangan marmer simetris dengan nat waterproof, instalasi pompa celup dan lampu bawah air (IP68).",
+        "description": "Kolam pemantul (reflecting pool) horizontal berlapis marmer krem di pelataran utama masjid yang memantulkan siluet kubah dan menara. Menyimbolkan penyucian jiwa, refleksi diri (muhasabah), harmoni dengan ekosistem air Banjarmasin, serta penyejuk iklim mikro.",
+        "address": "Jl. Pangeran samudera",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5930344,
+          -3.3170923
+        ]
+      },
+      "properties": {
+        "id": "BTG-018",
+        "name": "Menara Pandang",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "Ir. Muryanta, Dinas Sumber Daya Air dan Drainase (DSDAD) Kota Banjarmasin",
+        "year": "2014",
+        "material": "Beton bertulang, kain membran tarik ( tensile membrane ), batu bata, mortar, kaca tempered, panel komposit/GRC ukir Banjar, baja antikarat (lift).",
+        "technique": "Pondasi tiang pancang/bore pile dalam, pengecoran bertahap dengan perancah, struktur rangka kaku (rigid frame), struktur atap membran tarik (tensile membrane), retrofitting rangka lift baja.",
+        "description": "Bangunan empat lantai berarsitektur Banjar Modern dengan fasad hijau terasi-putih, Galeri Baiman di lantai 2, dan dek observasi terbuka di lantai 4 beratap membran putih melengkung menyerupai Bubungan Tinggi. Menyimbolkan kemajuan kota modern yang berakar pada tradisi Banjar dan keterbukaan terhadap Sungai Martapura.",
+        "address": "Jl. Kapten Piere Tendean No.07, RT.16/RW.2, Kelurahan Gadang, Kecamatan Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70123",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.589973,
+          -3.3272384
+        ]
+      },
+      "properties": {
+        "id": "BTG-019",
+        "name": "Tugu Adipura",
+        "alternativeName": "Monumen Hattrick Adipura",
+        "category": "Tugu",
+        "creator": "Tim Teknis DLH",
+        "year": "2017",
+        "material": "Kuningan murni, baja tahan karat (stainless steel), rangka besi/baja, beton bertulang, keramik/batu alam, lapisan clear goldplate.",
+        "technique": "Fabrikasi pelat logam, konstruksi rangka besi internal, pengecoran beton bertulang, pelapisan clear goldplate dan coating pelindung.",
+        "description": "Pilar beton berlapis batu alam gelap dengan aksen perak dan replika piala Adipura kuningan emas setinggi ±2,5 m di puncaknya. Menyimbolkan prestasi hattrick Adipura Banjarmasin (2015–2017), transformasi \"Simpang Camuh\" menjadi ruang kota teratur, serta tanggung jawab kebersihan bersama.",
+        "address": "Simpang Telawang, Kertak Baru Ilir, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70231.",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ilir",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5935812,
+          -3.320419
+        ]
+      },
+      "properties": {
+        "id": "BTG-020",
+        "name": "Terowongan Antasari",
+        "alternativeName": "",
+        "category": "Street Furniture",
+        "creator": "Tim Teknis PUPR",
+        "year": "2013",
+        "material": "beton cor, sheet pile baja/beton, plester semen, paving block, guiding block , cat mural.",
+        "technique": "cut and cover modifikasi, retaining wall , pengecoran cast-in- situ, sistem drainase mikro, lukis mural dinding.",
+        "description": "Lorong jalur pejalan kaki di kolong Jembatan Merdeka yang dinding betonnya dihiasi mural motif kain sasirangan sepanjang lintasan. Menampilkan identitas wastra tradisional Banjar sekaligus menghidupkan estetika ruang bawah jembatan.",
+        "address": "Kawasan Wisata Siring Pierre Tendean, Gadang, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70111.",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5927193,
+          -3.3231239
+        ]
+      },
+      "properties": {
+        "id": "BTG-021",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Kune",
+        "year": "2025",
+        "material": "Cat semprot (spray paint), pernis pelindung (clear coat anti-UV), pelat besi rolling door.",
+        "technique": "Lukis semprot (spray painting), pelapisan varnish pelindung.",
+        "description": "Ilustrasi pedal gitar dan rangkaian not balok di atas permukaan rolling door ruko. Mengusung tema musik dan ekspresi budaya urban.",
+        "address": "Jl. Simpang Hasanuddin HM, RW 02, Kelurahan Kertak Baru Ulu, Kecamatan Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan (Kode Pos: 70111).",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5928188,
+          -3.3232264
+        ]
+      },
+      "properties": {
+        "id": "BTG-022",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Big Jeff",
+        "year": "2024",
+        "material": "Cat semprot (spray paint), pernis pelindung (clear coat anti-UV), pelat besi rolling door.",
+        "technique": "Lukis kuas (brush) pembentuk pola, semprot aerosol.",
+        "description": "Komposisi susunan not balok berwarna-warni di atas rolling door. Mengangkat tema musik dan menegaskan identitas kawasan kota lama sebagai pusat kebudayaan, bukan sekadar kawasan kuliner.",
+        "address": "Hasanuddin HM, RW 02, Kelurahan Kertak Baru Ulu, Kecamatan Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan (Kode Pos: 70111).",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5928936,
+          -3.3231222
+        ]
+      },
+      "properties": {
+        "id": "BTG-023",
+        "name": "Cook Warm",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Big Jeff",
+        "year": "2024",
+        "material": "Cat akrilik eksterior, cat tembok, cat semprot, pernis pelindung (clear coat anti-UV).",
+        "technique": "Sketsa grid/proyeksi, block painting dengan kuas, lining dan gradasi semprot/kuas kering, pelapisan clear coat.",
+        "description": "Mural flat art bergaris tepi tegas berpalet merah marun, jingga, krem yang menampilkan karakter berbaju biru menyemprot komponen industri di sekitar pintu besi putih nyata. Menyimbolkan etos kerja, revitalisasi kawasan kota lama dari kumuh menjadi hidup, harmoni arsitektur lama-baru, dan dinamika air.",
+        "address": "Jl. Simpang Hasanuddin HM, RW 02, Kelurahan Kertak Baru Ulu, Kecamatan Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan (Kode Pos: 70111). [1, 2, 3]",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5930539,
+          -3.322837
+        ]
+      },
+      "properties": {
+        "id": "BTG-024",
+        "name": "",
+        "alternativeName": "",
+        "category": "Grafiti",
+        "creator": "Big Jeff",
+        "year": "2022",
+        "material": "Cat semprot akrilik, spidol cat permanen (paint marker), cat dasar besi.",
+        "technique": "Semprot aerosol (fill-in, skinny cap outlining, drop shadow, semprotan bersudut pada lipatan besi), handstyle tagging.",
+        "description": "Tipografi grafiti bergaya bubble/block bertumpuk dengan isian hijau tua, garis luar putih, bayangan 3D krem, dan cipratan latar magenta di atas pintu lipat besi berkarat, disertai tagging hijau di tiang beton. Menyimbolkan klaim eksistensi subkultur jalanan, perlawanan estetika terhadap kekusaman ruko kosong, dan kebebasan ekspresi.",
+        "address": "Jl. Simpang Hasanuddin HM, RW 02, Kelurahan Kertak Baru Ulu, Kecamatan Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.593134,
+          -3.3226943
+        ]
+      },
+      "properties": {
+        "id": "BTG-025",
+        "name": "",
+        "alternativeName": "",
+        "category": "Grafiti",
+        "creator": "D.B",
+        "year": "2022",
+        "material": "Cat semprot akrilik, spidol cat putih (paint marker), cat dasar besi.",
+        "technique": "Color blocking dua warna, efek bayangan 3D, outlining garis cepat (skinny cap), semprotan bersudut, single-stroke handstyle tagging.",
+        "description": "Grafiti style-writing dengan huruf pertama menyerupai petir emas, isian dua warna (biru muda dan biru tua keabu-abuan), garis luar putih, bayangan ungu tua, motif setengah lingkaran emas di sisi kanan, serta tagging \"KFB\". Menyimbolkan energi kreatif anak muda, harapan baru di sudut kota tua yang kusam, dan penanda identitas kolektif.",
+        "address": "Kawasan Bandarmasih Tempo Doeloe ? Jl. Simpang Hasanuddin HM II, RT 10 / RW 02, Kelurahan Kertak Baru Ulu, Kecamatan Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan.",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.593112,
+          -3.322738
+        ]
+      },
+      "properties": {
+        "id": "BTG-026",
+        "name": "",
+        "alternativeName": "",
+        "category": "Grafiti",
+        "creator": "",
+        "year": "2022",
+        "material": "Cat semprot",
+        "technique": "Gaya piece/semi-wildstyle, pelapisan warna bertahap (layering), kontrol tekanan semprotan bebas (freehand), handstyle tagging.",
+        "description": "Grafiti kontemporer berlekuk geometris tajam dengan kombinasi warna biru toska muda, ungu, dan putih, garis luar hitam tebal, latar lingkaran putih besar, serta tagging \"SPT • BJM\". Menyimbolkan fajar kebangkitan kawasan kota lama, ketangguhan anak muda urban, pertemuan masa lalu dan masa kini, serta kebanggaan lokal Banjarmasin.",
+        "address": "Jl. Hasanuddin HM No.90, Kertak Baru Ulu, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70231",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5931537,
+          -3.322656
+        ]
+      },
+      "properties": {
+        "id": "BTG-027",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural Grafiti",
+        "creator": "",
+        "year": "2026",
+        "material": "Cat semprot",
+        "technique": "Gaya wildstyle, gradasi warna (color fading/blending), efek bayangan 3D dan highlight, penggantian nosel (skinny cap & fat cap).",
+        "description": "Grafiti berskala besar bergaya wildstyle dengan struktur huruf tajam yang saling mengunci, gradasi merah ke jingga dan ungu ke biru toska, garis luar hitam tebal, serta tagging jingga-merah di bagian bawah. Menyimbolkan dinamika dan kompleksitas ruang kota, resistensi estetika terhadap ruang terbengkalai, serta katarsis emosi urban.",
+        "address": "Jl. Hasanuddin HM No.90, Kertak Baru Ulu, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70231",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5932068,
+          -3.3226684
+        ]
+      },
+      "properties": {
+        "id": "BTG-028",
+        "name": "13 12 ACAB 4 ever",
+        "alternativeName": "",
+        "category": "Grafiti",
+        "creator": "Cook",
+        "year": "2026",
+        "material": "Cat semprot akrilik, spidol cat/permanen berbasis minyak, cat tembok eksterior.",
+        "technique": "Semprot aerosol (isian arsir tipis dan outline tebal), goresan tangan bebas satu tarikan (one-stroke handstyle tagging).",
+        "description": "Grafiti angka \"1312\" bergaya balok dengan isian arsir merah dan garis luar hitam tebal, disertai tulisan spidol hitam \"Ceok\" bermahkota di atas dan \".ACAB . 4EVER\" di bawah. Menyimbolkan sandi numerik anti-otoritas, ketidakpatuhan terhadap aturan formal, klaim teritorial, dan spontanitas jalanan. .",
+        "address": "Jl. Hasanuddin HM No.90, Kertak Baru Ulu, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70231",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5929069,
+          -3.3230784
+        ]
+      },
+      "properties": {
+        "id": "BTG-029",
+        "name": "Grafiti mahkota",
+        "alternativeName": "",
+        "category": "Grafiti",
+        "creator": "",
+        "year": "2021",
+        "material": "Cat semprot (spray paint) putih, panel besi/baja.",
+        "technique": "Semprot aerosol tekanan manual (freehand tagging).",
+        "description": "Coretan gaya jalanan (handstyle/tag) berwarna putih dengan sudut tajam di bagian atas menyerupai mahkota di atas panel besi tua yang mengalami korosi berat dan dilengkapi kisi-kisi kawat belah ketupat. Merupakan ekspresi personal dan penandaan teritorial subkultur jalanan. dengan cat semprot.",
+        "address": "Jl. Hasanuddin HM",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.59289,
+          -3.3230983
+        ]
+      },
+      "properties": {
+        "id": "BTG-030",
+        "name": "Mural kota lama",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "",
+        "material": "Cat semprot (spray paint) hijau dan jingga/merah-merah muda, pernis pelindung anti-UV.",
+        "technique": "Semprot aerosol, gradasi warna vertikal, outlining tebal.",
+        "description": "Grafiti vertikal bergaya bubble-style bertumpuk dengan gradasi warna merah tua, jingga, hingga merah muda pastel yang dibingkai garis luar hijau toska tua pada pintu/panel tua. Menyimbolkan klaim eksistensi diri, reklamasi ruang terbengkalai, dan kebebasan berekspresi di luar galeri formal.",
+        "address": "Jl.Hasanuddin HM",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5931333,
+          -3.322879
+        ]
+      },
+      "properties": {
+        "id": "BTG-031",
+        "name": "South Borneo  squad  dan Big Jeff",
+        "alternativeName": "",
+        "category": "Grafiti",
+        "creator": "South Borneo squad dan Big jef",
+        "year": "2021",
+        "material": "Cat semprot (spray paint) putih, cairan pembersih cat (graffiti remover/tiner), rust converter, gerbang besi.",
+        "technique": "Semprot aerosol (handstyle tagging).",
+        "description": "Coretan tagging grafiti berwarna putih dengan simbol mahkota kecil di bagian atas. Menyimbolkan klaim teritorial, status penghormatan (king/queen) dalam budaya grafiti, dan pembangkangan visual pada fasilitas terbengkalai.",
+        "address": "Jl. Hasanuddin HM",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5933738,
+          -3.3226697
+        ]
+      },
+      "properties": {
+        "id": "BTG-032",
+        "name": "Dari timur ke selatan",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "5ive Pointz Graffiti and Mural",
+        "year": "2024",
+        "material": "Cat semprot, cat tembok eksterior, cat dasar emulsi.",
+        "technique": "Buffing dan undercoating dengan rol, color blocking, semprot bebas (freehand spraying), outlining dengan skinny cap, gradasi warna (flaring), handstyle tagging.",
+        "description": "Mural kontemporer-abstrak penuh warna cerah (hijau, biru, merah muda) yang memadukan karakter gajah, pola abstrak, dan huruf grafiti bergradasi. Mengangkat tema \"Expose Banjar: Perjalanan Urbanisasi Banjar\" yang merepresentasikan transformasi kehidupan masyarakat Banjar dari masa lalu ke era modern.",
+        "address": "Jl. Hasanuddin HM",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5933505,
+          -3.322764
+        ]
+      },
+      "properties": {
+        "id": "BTG-033",
+        "name": "graffiti gaya wildstyle",
+        "alternativeName": "",
+        "category": "Mural Grafiti",
+        "creator": "Dirty 0511",
+        "year": "2024",
+        "material": "Cat semprot, cat tembok akrilik.",
+        "technique": "Buffing pelapisan dasar dengan rol, gradasi semprot (fading), outlining dan inlining, kontrol tekanan kaleng (can control), handstyle tagging.",
+        "description": "Grafiti wildstyle bertuliskan \"BERKA\" dengan huruf geometris tajam berdimensi 3D dalam gradasi kuning-jingga-merah di atas latar abstrak biru-cokelat-ungu, dilengkapi tagging \"DIRTY 0511\", angka \"24\", dan inisial \"BK\". Menyimbolkan identitas lokal Banjarmasin (kode area 0511), dialog antara bangunan tua dan energi muda, serta pergeseran grafiti menjadi dekorasi kota yang diakui.",
+        "address": "Jl. Hasanuddin HM",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.605618,
+          -3.3278404
+        ]
+      },
+      "properties": {
+        "id": "BTG-034",
+        "name": "Grafiti BIG 1",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Pangeran Antasari",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Sungai Baru",
+        "accessibility": "Terbuka untuk Publik"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6056923,
+          -3.3271382
+        ]
+      },
+      "properties": {
+        "id": "BTG-035",
+        "name": "Grafiti 2",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Pangeran Antasari",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Sungai Baru",
+        "accessibility": "Terbuka untuk Publik"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6055187,
+          -3.3276027
+        ]
+      },
+      "properties": {
+        "id": "BTG-036",
+        "name": "Grafiti 2",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "Jl Pangeran Antasari",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Sungai Baru",
+        "accessibility": "Terbuka untuk Publik IDENTITAS & SPESIFIKASI KARYA CATATAN VISUAL, PERAWATAN & GEOSPASIAL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5925294,
+          -3.3156789
+        ]
+      },
+      "properties": {
+        "id": "BTG-040",
+        "name": "Halte 0 Km",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "Samsul Bahri",
+        "year": "2023",
+        "material": "bollard, guiding block, WPC, baja dan besi hollow, batu alam/paving block, kaca.",
+        "technique": "Pondasi tiang pancang mini/cerucuk lahan basah, konstruksi baja modular prefabrikasi (off -site fabrication), arsitektur integrasi antarmoda ramah disabilitas, drainase berpori.",
+        "description": "Halte transit modern berkonsep riverfront dengan dinding ikonik terakota bertuliskan \"KAWASAN INTEGRASI NOL KILOMETER\", lambang Kayuh Baimbai, jalur pedestrian marun-abu dengan guiding block kuning, bollard bola beton, kanopi hitam, serta tangga dermaga kelotok. Menyimbolkan identitas Kota Seribu Sungai, titik nol peradaban urban, transportasi ramah lingkungan, dan semangat gotong royong.",
+        "address": "Jalan Jenderal Sudirman No. 14, Antasan Besar, Kecamatan Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan (Kode Pos: 70114).",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5925195,
+          -3.3150258
+        ]
+      },
+      "properties": {
+        "id": "BTG-041",
+        "name": "Taman siring 0 km",
+        "alternativeName": "0 km",
+        "category": "Street Furniture",
+        "creator": "",
+        "year": "2015",
+        "material": "Besi, beton bertulang, batu alam/paving block.",
+        "technique": "",
+        "description": "Ruang terbuka publik seluas ±1,74 hektare di bantaran Sungai Martapura yang dilengkapi elemen penanda titik 0 Kilometer, jalur pedestrian, dan bangku taman. Berdiri di lahan eks- Kantor Gubernur Kalsel sebagai simbol \"Pal Nol\" yang menghubungkan sejarah masa lalu Banjarmasin dengan ruang rekreasi urban modern.",
+        "address": "Jalan Jenderal Sudirman No. 14, Kelurahan Antasan Besar, Kecamatan Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70123.",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5821471,
+          -3.3267431
+        ]
+      },
+      "properties": {
+        "id": "BTG-045",
+        "name": "Together (Bersama)",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Mike Karolos",
+        "year": "2024",
+        "material": "Cat akrilik, cat semprot (spray paint), pernis pelindung (anti-UV & waterproof clear coat).",
+        "technique": "Lukis mural manual (hand - painted mural), abstraksi geometris, flat color blocking berlapis, bold outlining.",
+        "description": "Lanskap pesisir Mediterania bergaya Santorini (Yunani) yang berbentuk geometris bertepi garis hitam tegas, menampilkan kapal di atas ombak berlapis biru-putih, deretan bangunan putih beratap kubah biru, serta siluet lingkaran matahari/bulan",
+        "address": "Jl. Dahlia",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Mawar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5859634,
+          -3.3227165
+        ]
+      },
+      "properties": {
+        "id": "BTG-046",
+        "name": "Masjid Al-Jihad Banjarmasin",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "Muhammad Arsyad Jafri",
+        "year": "1969",
+        "material": "Beton bertulang, struktur baja, batu bata, kayu ulin (struktur awal), atap seng/logam, keramik, granit.",
+        "technique": "Pondasi tiang pancang dalam (mini pile lahan rawa), struktur rangka baja bentang lebar tanpa tiang tengah, instalasi mekanikal eskalator, restraining box mekanis kurban.",
+        "description": "Bangunan masjid modern tiga lantai bernuansa putih dan hijau dengan ruang salat utama lapang tanpa kolom tengah serta dilengkapi fasilitas eskalator ramah lansia/difabel. Mengusung tema Islam Berkemajuan yang memadukan kemodernan teknologi, inklusivitas jemaah, dan kesatuan saf ibadah.",
+        "address": "Jl. Cempaka Besar",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5933667,
+          -3.31641
+        ]
+      },
+      "properties": {
+        "id": "BTG-050",
+        "name": "Patung Hanuman",
+        "alternativeName": "",
+        "category": "Relief Bangunan",
+        "creator": "",
+        "year": "2010",
+        "material": "Batu andesit",
+        "technique": "Pahat batu (tatah)",
+        "description": "Arca kera antropomorfik duduk bersila dengan gestur menyembah (anjali mudra), bermahkota dan berkalung ukir. Melambangkan kesetiaan, perlindungan, dan penjaga spiritual dalam kosmologi Hindu-Jawa.",
+        "address": "Jl. Pangeran samudera",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.593409,
+          -3.3172745
+        ]
+      },
+      "properties": {
+        "id": "BTG-051",
+        "name": "GARDU LISTRIK ANIEM (JL. \nKAPTEN PIERE TENDEAN)",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "",
+        "material": "Beton, besi.",
+        "technique": "",
+        "description": "angunan gardu listrik era kolonial berdinding abu- abu dengan pilar hitam. Merepresentasikan sejarah infrastruktur kelistrikan kota.",
+        "address": "Jl Kapten Piere Tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5935398,
+          -3.3254929
+        ]
+      },
+      "properties": {
+        "id": "BTG-052",
+        "name": "Mesjid Noor Banjarmasin",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "1971",
+        "material": "Beton, kayu, besi.",
+        "technique": "",
+        "description": "angunan masjid bersejarah dominan abu-abu beraksen kuning dengan deretan jendela hitam di kawasan perdagangan Sudimampir.",
+        "address": "Jl Pangeran Samudra",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Sulit untuk parkir roda empat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5912852,
+          -3.3163169
+        ]
+      },
+      "properties": {
+        "id": "BTG-053",
+        "name": "Gardu Listrik ANIEM Jl D. I. Panjaitan",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "",
+        "material": "Beton dan besi",
+        "technique": "",
+        "description": "Gardu listrik era kolonial berdinding krem dengan pilar hijau dan instalasi kabel luar. Merepresentasikan sejarah infrastruktur kota.",
+        "address": "Jl D. I. Panjaitan",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5930124,
+          -3.307923
+        ]
+      },
+      "properties": {
+        "id": "BTG-054",
+        "name": "Gardu Listrik ANIEM Jl Sulawesi",
+        "alternativeName": "",
+        "category": "Bangunan Street Furniture",
+        "creator": "",
+        "year": "",
+        "material": "Beton dan besi",
+        "technique": "",
+        "description": "Bangunan gardu listrik berbentuk kotak berdinding krem dengan pintu besi peninggalan era kolonial.",
+        "address": "Jl Sulawesi",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Pasar Lama",
+        "accessibility": "Terbatas / Perlu Izin. Sulit karena terhalang lapak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5880383,
+          -3.32306
+        ]
+      },
+      "properties": {
+        "id": "BTG-055",
+        "name": "GARDU LISTRIK ANIEM (JL. H. \nDJOK MENTAYA)",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "",
+        "material": "Beton dan besi",
+        "technique": "",
+        "description": "Gardu listrik kolonial berdinding krem dan pilar hijau tanpa daun pintu. Merepresentasikan sejarah infrastruktur kota.",
+        "address": "Jl H. Djok Mentaya",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5969667,
+          -3.324905
+        ]
+      },
+      "properties": {
+        "id": "BTG-056",
+        "name": "NV Handel Maatschappij Oentjeng",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "1930",
+        "material": "Besi, seng, dan kayu",
+        "technique": "",
+        "description": "Bangunan bekas kantor dagang era 1930 di tepi sungai dengan bagian depan terawat dan bagian belakang terbengkalai. Merepresentasikan sejarah ekspor-impor maritim Banjarmasin.",
+        "address": "Jl Pegadaian",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Pekapuran Laut",
+        "accessibility": "Terbatas / Perlu Izin. Sulit bagi publik umum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5990633,
+          -3.3138067
+        ]
+      },
+      "properties": {
+        "id": "BTG-057",
+        "name": "Gardu Listrik ANIEM Jl Seberang Mesjid",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "Bangunan gardu listrik kolonial berdinding krem. Merepresentasikan sejarah infrastruktur kelistrikan kota.",
+        "address": "Jl Seberang Mesjid",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.588284,
+          -3.3048277
+        ]
+      },
+      "properties": {
+        "id": "BTG-061",
+        "name": "Monumen Banjarmasin bungas",
+        "alternativeName": "",
+        "category": "Tugu Relief Grafiti",
+        "creator": "Misbach Tamrin",
+        "year": "1985",
+        "material": "Pelat besi/logam, baja tahan karat (stainless steel), beton bertulang, batu alam.",
+        "technique": "Pemotongan dan pengelasan pelat logam, 3D box letter sign, pengecoran beton bertulang, pemasangan batu alam, pengecatan semprot.",
+        "description": "Plang huruf timbul abu-abu \"BANJARMASIN BUNGAS\" di atas pot batu alam dengan latar monumen logam emas- perak bermotif ukiran Banjar. Menyimbolkan semangat gotong royong (Kayuh Baimbai), visi kota BUNGAS, dan harmoni tradisi- modernitas.",
+        "address": "Jl. S. Parman",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Pasar Lama",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.58912,
+          -3.309935
+        ]
+      },
+      "properties": {
+        "id": "BTG-062",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2023",
+        "material": "Cat semprot & buffing",
+        "technique": "",
+        "description": "Gaya tipografi mural kontemporer. (Tema/Muatan Simbolik: Estetika ruang usaha).",
+        "address": "Jl. S. Parman",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5891722,
+          -3.3099543
+        ]
+      },
+      "properties": {
+        "id": "BTG-064",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2023",
+        "material": "Cat semprot.",
+        "technique": "Semprot aerosol, outlining, color blocking, drop shadow, fading.",
+        "description": "Tipografi grafiti bubble/wildstyle berwarna biru toska dengan garis luar putih dan bayangan hitam-ungu di atas dinding batako ekspos berpagar seng. Menyimbolkan jejak eksistensi seniman jalanan dan intervensi warna pada sudut kota kusam.",
+        "address": "Jl. S. Parman",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5890189,
+          -3.3099687
+        ]
+      },
+      "properties": {
+        "id": "BTG-065",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat semprot, cat tembok eksterior.",
+        "technique": "Blocking dasar dengan rol, semprot aerosol bebas (freehand), wildstyle lettering, gradasi (blending), kontrol nosel (fat & skinny cap).",
+        "description": "Ilustrasi kepala robot mecha bervisor hitam dan helm oranye- biru yang dibingkai lingkaran huruf wildstyle serta latar ombak warna- warni kontras. Menyimbolkan ketertarikan generasi muda pada budaya pop, teknologi, dan dinamika ruang urban.",
+        "address": "Jl. S.Parman",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5926493,
+          -3.314394
+        ]
+      },
+      "properties": {
+        "id": "BTG-066",
+        "name": "Tugu Proklamasi",
+        "alternativeName": "Tugu ALRI Divisi IV Pertahanan Kalimantan",
+        "category": "Tugu",
+        "creator": "Dinas Pekerjaan Umum (kolektif)",
+        "year": "1985",
+        "material": "Beton bertulang, semen plester, batu gunung/bata, batu pecah, cat eksterior (weather-shield).",
+        "technique": "Pengecoran beton monolitik, pondasi tapak berundak, plesteran acian, semen sikat/kamprot.",
+        "description": "Tugu obelisk putih meruncing di atas landasan melingkar tiga undakan. Menyimbolkan tekad bulat nasionalisme, perjuangan kemerdekaan ALRI Divisi IV Pertahanan Kalimantan, dan prinsip Trisakti.",
+        "address": "Jalan Jenderal Sudirman, Kelurahan Antasan Besar, Kecamatan Banjarmasin Tengah, Kota Banjarmasin, Provinsi Kalimantan Selatan",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6054936,
+          -3.3276908
+        ]
+      },
+      "properties": {
+        "id": "BTG-067",
+        "name": "Grafiti 1",
+        "alternativeName": "",
+        "category": "Grafiti Street Art",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "Grafiti pada dinding penutup lahan di koridor Jl. Pangeran Antasari.",
+        "address": "Jl Pangeran Antasari",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Sungai Baru",
+        "accessibility": "Terbuka untuk Publik"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5818409,
+          -3.3156589
+        ]
+      },
+      "properties": {
+        "id": "BTG-069",
+        "name": "KING ROYAL PRIDE",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Jeffry Andika",
+        "year": "2021",
+        "material": "Cat semprot, cat dinding.",
+        "technique": "Spray",
+        "description": "Tipografi dua lapis bertuliskan \"KING\" bergaya huruf blok emas dan \"ROYAL PRIDE\" bergaya kaligrafi jalanan gradasi putih-emas berbingkai bayangan hitam tebal.",
+        "address": "Jl. Batu benawa raya",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Teluk Dalam",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5819042,
+          -3.3156128
+        ]
+      },
+      "properties": {
+        "id": "BTG-070",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Jeffry Andika",
+        "year": "2021",
+        "material": "Cat semprot",
+        "technique": "Semprot aerosol, wildstyle, karakter ilustratif.",
+        "description": "Deretan mural kolaboratif di pagar sekolah yang menampilkan tipografi wildstyle \"SEAK\" berpadu ilustrasi ikan bersisik, primata/bekantan, enggang, harimau, dan penari. Menyimbolkan kekayaan fauna Kalimantan, kelestarian sungai- hutan, dan solidaritas komunitas seni jalanan.",
+        "address": "Jl. Batu Benawa",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Teluk Dalam",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5819,
+          -3.315548
+        ]
+      },
+      "properties": {
+        "id": "BTG-071",
+        "name": "BOKER/BOKES",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "SBC",
+        "year": "2026",
+        "material": "Cat semprot, cat dinding.",
+        "technique": "Semprot aerosol, semi- wildstyle, color blocking, efek 3D drop shadow.",
+        "description": "Grafiti bertuliskan \"BOKER\" dan \"BOKES\" berwarna hitam pekat dengan garis tepi oranye menyala di atas latar biru cerah serta inisial kru \"SBC\". Menyimbolkan eksistensi diri, solidaritas kelompok, dan keberanian berekspresi di ruang publik.",
+        "address": "Jl. Batu Benawa",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Teluk Dalam",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5821033,
+          -3.3155083
+        ]
+      },
+      "properties": {
+        "id": "BTG-072",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Big Jeff",
+        "year": "2026",
+        "material": "Cat semprot, cat dinding.",
+        "technique": "Semprot aerosol, 3D wildstyle, gradasi lembut (soft spray), cast shadow.",
+        "description": "Rangkaian huruf wildstyle miring berwarna abu-abu kehijauan dengan efek blok 3D ungu tua dan tanda tangan \"BIG JEFF?\" di atas latar putih yang menimpa mural lama \"HELLO\". Menyimbolkan dialog ruang kota (urban palimpsest) dan kebebasan berekspresi.",
+        "address": "Jl. Batu Benawa",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Teluk Dalam",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5934955,
+          -3.3170175
+        ]
+      },
+      "properties": {
+        "id": "BTG-073",
+        "name": "Mural bekantan",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "MHM",
+        "year": "2019",
+        "material": "Cat tembok akrilik, cat semprot, lapisan pelindung (coating).",
+        "technique": "Ilusi / 3D perspektif",
+        "description": "Ilustrasi bekantan dewasa duduk di dahan pohon tepi hutan sungai dengan bingkai ilusi dinding bata retak dan tulisan identitas RT 16 RW 02 Kel. Gadang. Menyimbolkan ikon fauna Kalsel, konservasi habitat lahan basah, dan gotong royong warga.",
+        "address": "Jl. Piere tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5935424,
+          -3.317036
+        ]
+      },
+      "properties": {
+        "id": "BTG-074",
+        "name": "Harimau",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "MHM",
+        "year": "2019",
+        "material": "Cat tembok akrilik, cat semprot, cat pelapis (coating).",
+        "technique": "Teknik lukis dinding",
+        "description": "Lukisan harimau berjalan lurus ke depan dengan kaki depan melangkah keluar dari bingkai ilusi dinding bata retak berlatar hutan tropis. Menyimbolkan konservasi satwa langka dan kedekatan permukiman kota dengan alam liar.",
+        "address": "Jl. Piere tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.593585,
+          -3.31699
+        ]
+      },
+      "properties": {
+        "id": "BTG-075",
+        "name": "GREEN EVOLUTION",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Vin bye Alfa",
+        "year": "2019",
+        "material": "Cat akrilik",
+        "technique": "Teknik lukis dinding",
+        "description": "Ilustrasi bola dunia di bawah pohon rindang, rumah hijau, kupu-kupu, tetesan air, dan tulisan melengkung \"GREEN EVOLUTION\" berlatar hitam pekat. Menyimbolkan perubahan gaya hidup ramah lingkungan, keseimbangan ekosistem, dan harapan penghijauan.",
+        "address": "Jl. Piere tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5936167,
+          -3.3170745
+        ]
+      },
+      "properties": {
+        "id": "BTG-076",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Vin bye Alfa",
+        "year": "2019",
+        "material": "Cat dasar & cat tembok",
+        "technique": "",
+        "description": "Potret pria berjas hitam berlatar papan kayu vertikal dan panel ukiran flora dengan kutipan \"Alam Memberi Kita Segala, Mari Lestarikan dan Jaga\" serta monogram \"MHM\". Menyimbolkan keteladanan kepemimpinan dan ajakan kolektif menjaga kelestarian alam.",
+        "address": "Jl. Piere tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5936134,
+          -3.317094
+        ]
+      },
+      "properties": {
+        "id": "BTG-077",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Vin bye Alfa",
+        "year": "2019",
+        "material": "Cat tembok",
+        "technique": "",
+        "description": "Lengkungan pelangi berwarna hijau, kuning keemasan, dan merah marun disertai tiga bintang besar kuning dan taburan bintang kecil berlatar langit biru berawan. Menyimbolkan harapan, keberagaman, serta dorongan optimisme dan semangat menggapai cita-cita tinggi, khususnya bagi anak- anak dan pelajar.",
+        "address": "Jl. Pierre tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5925533,
+          -3.3145317
+        ]
+      },
+      "properties": {
+        "id": "BTG-078",
+        "name": "Panggung Terbuka 0km",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "2004",
+        "material": "Kain membran sintetis (PVC/PTFE), baja profil WF, baja hollow, beton bertulang, keramik/plester acian.",
+        "technique": "Pondasi tiang pancang mini, pengecoran beton cast-in- situ, fabrikasi rangka batang baja (space truss), struktur tarik membran (prestressed tensile), pelapisan antikarat.",
+        "description": "Panggung terbuka tanpa dinding dengan atap tenda membran putih dua puncak kerucut yang ditopang rangka baja putih dan empat kolom berumpak beton. Menyimbolkan layar perahu bahari, keterbukaan ruang publik tepi sungai, dan orientasi pusat kota 0 Kilometer.",
+        "address": "Jl. Jendral sudirman",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Antasan Besar",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5872567,
+          -3.32123
+        ]
+      },
+      "properties": {
+        "id": "BTG-084",
+        "name": "RUANG TERBUKA SAMPING RTH \nKAMBOJA",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "Dinas Lingkungan Hidup (DLH) Kota Banjarmasin",
+        "year": "",
+        "material": "Beton",
+        "technique": "Cor",
+        "description": "Lahan terbuka berlapis perkerasan beton di samping kawasan RTH Kamboja..",
+        "address": "Jalan H. Anang Adenansi",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5872183,
+          -3.3218067
+        ]
+      },
+      "properties": {
+        "id": "BTG-085",
+        "name": "Air Mancur Menari Taman Kamboja",
+        "alternativeName": "Banyu Bejoget",
+        "category": "Air Mancur",
+        "creator": "PT. Carbek",
+        "year": "2018",
+        "material": "Beton bertulang berlapis waterproofing & baja tahan karat",
+        "technique": "",
+        "description": "Air mancur dalam kolam melingkar dengan pancuran tinggi dan tata cahaya lima spektrum warna di Taman Kamboja.",
+        "address": "Jalan H. Anang Adenansi",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Sulit bagi pengguna kursi roda ke bibir kolam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.587505,
+          -3.3223717
+        ]
+      },
+      "properties": {
+        "id": "BTG-086",
+        "name": "Ruang Terbuka Dalam Kamboja",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "Dinas Lingkungan Hidup (DLH) Kota Banjarmasin",
+        "year": "",
+        "material": "Beton",
+        "technique": "Cor",
+        "description": "Pelataran terbuka berbahan cor beton di bagian dalam kawasan RTH Kamboja.",
+        "address": "Jalan H. Anang Adenansi",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik. Sulit bagi pengguna kursi roda di beberapa tangga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5931336,
+          -3.3233622
+        ]
+      },
+      "properties": {
+        "id": "BTG-087",
+        "name": "Area Kotalama",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "Antonio M",
+        "year": "2019",
+        "material": "Beton, kayu, dan kaca",
+        "technique": "",
+        "description": "Deretan bangunan ruko lama yang difungsikan sebagai kafe dengan area duduk terbuka serta hiasan mural dan grafiti. Merepresentasikan ruang ekspresi kreatif anak muda di kawasan kota tua.",
+        "address": "Kawasan Kota Lama",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Kertak Baru Ulu",
+        "accessibility": "Terbuka untuk Publik."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5932379,
+          -3.3175832
+        ]
+      },
+      "properties": {
+        "id": "BTG-088",
+        "name": "Panggung 1 Banjarmasin",
+        "alternativeName": "Banjarmasin Culture Hub",
+        "category": "Bangunan",
+        "creator": "Dinas PUPR Kota Banjarmasin (konsultan/kontraktor)",
+        "year": "2016",
+        "material": "PVC/PTFE, pipa baja struktural, baja H-beam, beton bertulang, keramik/granit eksterior, batu alam, besi tempa/hollow.",
+        "technique": "arch frame, pengelasan panas membran, tensioning, elevasi lantai, pengelasan dan pemotongan pelat logam.",
+        "description": "Plaza semi-terbuka beratap membran putih melengkung di samping Rumah Anno 1925 dengan lantai granit gelap dan pagar besi berornamen ukiran Banjar. Menyimbolkan dialog tradisi-modernitas, keterbukaan ruang kreatif, dan poros penghubung jalan raya ke tepi sungai.",
+        "address": "Jl. Kapten piere tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5957586,
+          -3.3177449
+        ]
+      },
+      "properties": {
+        "id": "BTG-089",
+        "name": "Kampung Toleransi Banjarmasin",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "Forum Kerukunan Umat Beragama (FKUB) Kota Banjarmasin, Badan Kesatuan Bangsa dan Politik (Kesbangpol) Kota Banjarmasin, dan Kalijaga Institute for Justice (KIJ) UIN Sunan Kalijaga Yogyakarta,",
+        "year": "2026",
+        "material": "Cat tembok eksterior, papan/gapura penanda kawasan.",
+        "technique": "Lukis mural dinding, penataan ruang publik tematik.",
+        "description": "Permukiman tepi sungai dan pecinan lama di Kelurahan Gadang yang mempertemukan Kelenteng Sutji Nurani, Vihara Dhammasoka, masjid/langgar, dan gereja dalam jarak berdekatan, dilengkapi mural kerukunan. Menyimbolkan filosofi Kayuh Baimbai dan kebinekaan dalam peringatan 500 tahun Banjarmasin.",
+        "address": "Jl. AES Nasution",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.593599,
+          -3.3169549
+        ]
+      },
+      "properties": {
+        "id": "BTG-090",
+        "name": "Menyadap Manurih Getah",
+        "alternativeName": "Manurih gatah",
+        "category": "Mural",
+        "creator": "Tim seniman/pelukis lokal Kalsel (koordinator Aswin Noor dkk.)",
+        "year": "2019",
+        "material": "Beton plesteran semen, cat dasar anti-alkali (sealer), cat tembok akrilik eksterior, lapisan pelindung (clear coat anti-UV).",
+        "technique": "Freehand sketching, lukis kuas manual, dry brush, layering, perspektif atmosferik.",
+        "description": "Lukisan realis seorang petani bertopi rimba menggores kulit batang pohon karet untuk mengalirkan lateks putih ke mangkuk penampung di kebun berkabut pagi. Menyimbolkan etos kerja pagi (bausaha), pemanfaatan alam berkelanjutan, dan sejarah ekonomi agraris Banua.",
+        "address": "Jl. Kapten piere tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.593495,
+          -3.3170633
+        ]
+      },
+      "properties": {
+        "id": "BTG-091",
+        "name": "Menyadap (Mural Seri 2)",
+        "alternativeName": "Manyadap hanua",
+        "category": "Mural",
+        "creator": "Tim seniman/pelukis lokal Kalsel (koordinator Aswin Noor dkk.)",
+        "year": "2019",
+        "material": "Beton plesteran semen, cat dasar anti-alkali (sealer), cat tembok akrilik eksterior, lapisan pelindung (clear coat anti-UV).",
+        "technique": "Freehand sketching, lukis kuas manual, dry brush, layering.",
+        "description": "Lukisan petani dari tampak belakang yang memanjat tangga bambu (sigai) sambil menyandang bumbung penampung nira (tuki) di tengah rimbun pohon aren. Menyimbolkan ketangkasan, pelestarian alam, dan warisan tradisi gula merah aren (gula habang).",
+        "address": "Jl. Kapten piere tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5935583,
+          -3.3169333
+        ]
+      },
+      "properties": {
+        "id": "BTG-092",
+        "name": "AREA MURAL DINAS \nPERPUSTAKAAN DAN ARSIP",
+        "alternativeName": "Area mural dinas perpustakaan dan arsip",
+        "category": "Mural",
+        "creator": "Tim seniman/pelukis lokal Kalsel (koordinator Aswin Noor dkk.)",
+        "year": "2019",
+        "material": "Dinding bata/batako plesteran semen, dempul eksterior, cat dasar anti- alkali (sealer), cat tembok akrilik eksterior, cat sintetis/enamel, clear coat matte.",
+        "technique": "Sketsa perspektif satu titik hilang, blocking, wet-on-wet blending, layering, scumbling/thin wash.",
+        "description": "Ilustrasi nelayan berdiri di atas jukung dekat jaring angkat bambu (tangkul/anco) di perairan sungai tenang berlatar cahaya senja keemasan. Menyimbolkan budaya sungai (riverine culture), kesabaran, keseimbangan hidup, dan etika ekologis.",
+        "address": "Jl. Kapten piere tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5936009,
+          -3.3166868
+        ]
+      },
+      "properties": {
+        "id": "BTG-093",
+        "name": "Area Mural Dhamasoka",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "",
+        "material": "Cat tembok",
+        "technique": "",
+        "description": "",
+        "address": "Jl. Kapten Piere Tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5934866,
+          -3.316976
+        ]
+      },
+      "properties": {
+        "id": "BTG-094",
+        "name": "Mendulang intan",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2019",
+        "material": "Beton plesteran semen, cat dasar anti-alkali (sealer), cat tembok akrilik eksterior, lapisan pelindung (clear coat anti-UV).",
+        "technique": "Freehand sketching, lukis kuas manual, blocking, layering, wet blending, gaya realis-impresionistik.",
+        "description": "Dua perempuan pendulang berdiri terendam air sungai sambil memutar dulang kayu (linggangan) di tengah rawa berumput hijau. Menyimbolkan ketekunan, ketangguhan perempuan Banjar, harmoni dengan sungai, dan identitas sejarah Tanah Intan.",
+        "address": "Jl. Kapten Piere tendean",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Gadang",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5787298,
+          -3.3175637
+        ]
+      },
+      "properties": {
+        "id": "BTG-096",
+        "name": "Pulau Insan",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "2006",
+        "material": "Tanah/sedimen kerukan, kayu galam, tiang pancang beton (paku bumi), beton bertulang, baja tulangan (rebar).",
+        "technique": "Pengerukan sedimen, pemadatan urukan (cut and fill), pemasangan siring kayu galam dan tiang pancang, konstruksi beton bertulang.",
+        "description": "Kerangka gedung beton bertingkat dua yang mangkrak tanpa dinding dan atap di tengah lahan urukan dengan tumpukan kayu galam di tepi sungai. Menyimbolkan rekonsiliasi ekologis (kolam retensi pengendali banjir) dan pemanfaatan ulang aset (adaptive reuse) menjadi pusat kesenian.",
+        "address": "Jl. Jafri zam-zam",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Teluk Dalam",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5793326,
+          -3.3211912
+        ]
+      },
+      "properties": {
+        "id": "BTG-097",
+        "name": "",
+        "alternativeName": "",
+        "category": "Street Art Mural",
+        "creator": "Big Jeff",
+        "year": "",
+        "material": "Cat semprot & cat tembok",
+        "technique": "Lukis",
+        "description": "Mural ilustratif menampilkan sosok gorila dengan mata tertutup kain slayer berwarna merah di koridor Jl. Sutoyo S.",
+        "address": "Jl. Sutoyo S / Teluk Dalam",
+        "district": "Banjarmasin Tengah",
+        "subdistrict": "Teluk Dalam",
+        "accessibility": "Terbuka untuk Publik. Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.57642,
+          -3.2827217
+        ]
+      },
+      "properties": {
+        "id": "BU-001",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural Street Art",
+        "creator": "Big Jeff",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "Seseorang dengan mata tertutup slayer hijau.",
+        "address": "Jl. HKSN",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Alalak Utara",
+        "accessibility": "Dapat dilihat oleh siapapun yang lewat namun agak tertutup tumbuhan liar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5899076,
+          -3.2973641
+        ]
+      },
+      "properties": {
+        "id": "BU-002",
+        "name": "Mural Pagelaran Seni",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Terlihat pelaminan di mana sepasang pengantin Banjar sedang menonton tamu mereka menikmati pagelaran seni. (Tema: Kerukunan dan acara nikah sebagai kesempatan berkumpul).",
+        "address": "UPTD Taman Budaya Prov. Kalsel",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5900702,
+          -3.2969836
+        ]
+      },
+      "properties": {
+        "id": "BU-003",
+        "name": "Mural Madihin & Balamut",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Kune",
+        "year": "",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Dua orang yang sedang Balamut dan Madihin. (Tema: Seni Balamut dan Madihin).",
+        "address": "Taman Budaya Prov. Kalsel",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5905141,
+          -3.2978422
+        ]
+      },
+      "properties": {
+        "id": "BU-004",
+        "name": "Mural Radap Rahayu",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Seorang penari Radap Rahayu dengan kostum berwarna kuning menggerakkan selendang berwarna hijau dan rambut dihiasi melati. (Tema: Tari Radap Rahayu).",
+        "address": "UPTD Taman Budaya Prov. Kalsel",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5886433,
+          -3.3036233
+        ]
+      },
+      "properties": {
+        "id": "BU-005",
+        "name": "Tugu berbentuk roket",
+        "alternativeName": "",
+        "category": "Tugu",
+        "creator": "",
+        "year": "2023",
+        "material": "Ban mobil bekas, pipa paralon PVC, kawat/besi, kayu/ranting, cat eksterior",
+        "technique": "Perakitan vertikal, bracing internal, pengecatan eksterior",
+        "description": "Instalasi berbentuk silinder tegak pipa PVC garis vertikal biru-putih yang tertancap di susunan ban mobil bekas biru tua dengan puncak sirip roket/kelopak bunga putih-kuning dan dikelilingi ranting putih beraksen merah di median jalan. (Tema: Eco-art Banjarmasin BAIMAN, mercusuar kemajuan, dan warna khas Banjar kuning & biru-putih).",
+        "address": "Jl.Brigjen H. Hasan Basri (Kayu Tangi)",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Alalak Utara",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.569598,
+          -3.2866149
+        ]
+      },
+      "properties": {
+        "id": "BU-007",
+        "name": "Komplek Datu Tomenggong Ronggo Ibrahim Soeria Kasuma",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "1893",
+        "material": "Kayu ulin (sirap, tiang, pagar ukir), beton/semen, marmer/keramik, logam/kuningan",
+        "technique": "Sambungan pasak kayu ulin knockdown, ukir tatah tradisional Banjar, perkuatan semen",
+        "description": "Makam Ronggo Afdeeling (1 877–1 893) berupa cungkup semi-terbuka beratap tumpang sirap ulin dengan tawing layar kuning-hijau berukir sulur, pagar kayu ukir, kain kelambu kuning keemasan, dan batu alam besar di pelataran. (Tema: Keteguhan kayu ulin, kebangsawanan kuning keemasan, dan kosmologi keselarasan alam).",
+        "address": "Jl. Alalak Selatan",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Alalak Selatan",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5699446,
+          -3.2684073
+        ]
+      },
+      "properties": {
+        "id": "BU-008",
+        "name": "Masjid Jami Tuhfaturroghibin",
+        "alternativeName": "Masjid nanas",
+        "category": "Bangunan",
+        "creator": "Tuan Guru H. Marwan bin H.M. Amin",
+        "year": "1938",
+        "material": "Kayu ulin (4 soko guru 40×40 cm), tajau belanga, seng tebal/aluminium, beton & semen",
+        "technique": "Sambungan pasak kayu tradisional tanpa paku (pengangkatan soko guru dengan takal & haur batung), tempa seng di atas tajau belanga",
+        "description": "Perpaduan gaya Timur Tengah dan atap tumpang tiga tingkat Banjar berwarna krem dan hijau tua dengan kubah depan bermahkota buah nanas (kanas) hijau. (Tema: Kanasa menyapu/membersihkan hati, kemakmuran hasil bumi Banjar, dan penghormatan kitab Syekh Muhammad Arsyad Al-Banjari).",
+        "address": "Jl. Alalak tengah",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Alalak Tengah",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5726755,
+          -3.2931436
+        ]
+      },
+      "properties": {
+        "id": "BU-009",
+        "name": "Komplek makam Sultan Suriansyah",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "1550",
+        "material": "Kayu ulin (pagar ukir, nisan, sirap), tanggul bata merah & bata kapur abad ke-16, beton, keramik/marmer",
+        "technique": "Sambungan pasak kayu tanpa paku, pahat tatah tembus (kerawangan).",
+        "description": "Cungkup utama makam raja pertama Kesultanan Banjar beratap tumpang limas berpagar kayu ulin ukir setinggi 2,35 m, kelambu hijau pekat bersulam emas, makam kerabat dan Khatib Dayan, serta sumur tua berpagar ulin. (Tema: Atap tumpang/Meru melambangkan tingkatan spiritual Syariat, Tarekat, Hakikat, dan Makrifat).",
+        "address": "Jl.kuin utara",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Kuin Utara",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5897786,
+          -3.2973878
+        ]
+      },
+      "properties": {
+        "id": "BU-010",
+        "name": "Mural (Belakang Gd. Wargasari)",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat Semprot",
+        "technique": "",
+        "description": "Mural 3 karakter berpakaian merah dengan ornamen bulu di kepala sedang menari, disertai dengan logo hari jadi ke-74 Provinsi Kalimantan Selatan.",
+        "address": "Jl. Brighend H. Hasan Basri (Kompleks Taman Budaya, Belakang Gedung Wargasari)",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Pangeran",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5904469,
+          -3.2975475
+        ]
+      },
+      "properties": {
+        "id": "BU-011",
+        "name": "Mural Proses Sasirangan",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Mural menggambarkan corak dan motif Sasirangan serta seseorang yang sedang memproses dan menjemurnya. (Tema: Proses pembuatan sasirangan).",
+        "address": "UPTD Taman Budaya Prov. Kalsel",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Sedikit sulit karena tidak terlihat sekilas dari gerbang Dan jalur ditutupi semak belukar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5898619,
+          -3.2973565
+        ]
+      },
+      "properties": {
+        "id": "BU-012",
+        "name": "Mural Belakang Wargasari 03",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat Tembok",
+        "technique": "",
+        "description": "Mural bergambar karakter seorang anak kecil dengan pakaian khas Banjar berwarna merah sedang terbang dengan payung kembang.",
+        "address": "Jl. Brigjen H. Hasan Basry (Taman Budaya)",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Pangeran",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5720748,
+          -3.2942401
+        ]
+      },
+      "properties": {
+        "id": "BU-013",
+        "name": "Taman Patih Masih",
+        "alternativeName": "",
+        "category": "Instalasi",
+        "creator": "",
+        "year": "2024",
+        "material": "Paving block, beton bertulang, baja struktural, besi tempa, kayu ulin/komposit, vegetasi",
+        "technique": "Tiang pancang dalam 42 m, pile slab, pelengkung beton bentang 40 m, lantai porus sand-cushion",
+        "description": "Taman ruang publik di bawah lengkungan Jembatan Patih Masih dengan pola paving merah-kuning-abu, bangku kayu-besi, pagar tepi Sungai Kuin, dan lampu minimalis. (Tema: Mengabadikan tokoh Kiai Pangeran Djagabaya / Patih Masih, simbol koalisi empat patih dan restorasi ruang bawah jembatan).",
+        "address": "Jl. Kuin utara",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Kuin Utara",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5898196,
+          -3.2974149
+        ]
+      },
+      "properties": {
+        "id": "BU-014",
+        "name": "Mural Belakang Wargasari #04",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat Tembok",
+        "technique": "",
+        "description": "Mural yang menunjukkan gambar sepasang pengantin dengan pakaian adat khas Banjar.",
+        "address": "Jl. Brigjen H. Hasan Basri",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Pangeran",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5762584,
+          -3.2945974
+        ]
+      },
+      "properties": {
+        "id": "BU-015",
+        "name": "Masjid Sultan Suriansyah",
+        "alternativeName": "Masjid Kuin",
+        "category": "Bangunan",
+        "creator": "Sultan Suriansyah ( Pangeran Samudera)",
+        "year": "1526",
+        "material": "Kayu ulin (4 tiang guru 1 0 m, sirap tumpang tiga, lantai panggung), cerucuk galam",
+        "technique": "Sambungan pasak kayu tanpa paku logam di atas cerucuk galam & balok galar; pahat ukir tinggi",
+        "description": "Masjid tertua di Kalsel berbentuk rumah panggung tepi Sungai Kuin beratap tumpang tiga sirap ulin bermahkota pataka, fasad hijau tua-kuning emas, menara azan kayu segi delapan, 4 tiang guru segi delapan, dan 1 7 pintu. (Tema: Syariat, Tarekat, Hakikat, Makrifat; mihrab 6 Rukun Iman; 1 7 rakaat salat).",
+        "address": "Jl. Kuin Utara",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Kuin Utara",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5900463,
+          -3.2974023
+        ]
+      },
+      "properties": {
+        "id": "BU-016",
+        "name": "Mural Belakang Wargasari #06",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat Tembok",
+        "technique": "",
+        "description": "Mural dengan gambar alat musik Gamalan Banjar dengan tulisan \"Alat Musik Gamalan Banjar\".",
+        "address": "Jl. Brigjen H. Hasan Basri",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Pangeran",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5901859,
+          -3.2974077
+        ]
+      },
+      "properties": {
+        "id": "BU-017",
+        "name": "Mural Mandulang Intan",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Kegiatan Mandulang Intan dalam palet warna biru, hijau, pink, dan merah. (Tema: Mandulang intan).",
+        "address": "UPTD Taman Budaya Prov. Kalsel",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5902802,
+          -3.2974966
+        ]
+      },
+      "properties": {
+        "id": "BU-018",
+        "name": "Mural Belakang Wargasari #08",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat Tembok",
+        "technique": "",
+        "description": "Mural dengan gambar tradisi Baayun Maulid.",
+        "address": "Jl. Brigjend H. Hasan Basri",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Pangeran",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.590514,
+          -3.2982596
+        ]
+      },
+      "properties": {
+        "id": "BU-019",
+        "name": "Balairungsari",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "",
+        "material": "Kayu, beton",
+        "technique": "",
+        "description": "Sebuah gedung berbentuk arsitektur tua dengan dinding putih dan atap cokelat yang digunakan untuk berbagai penampilan kesenian.",
+        "address": "UPTD Taman Budaya Prov. Kalsel",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5903758,
+          -3.2974262
+        ]
+      },
+      "properties": {
+        "id": "BU-020",
+        "name": "Mural Belakang Wargasari #10",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "Robby A. M. & Sutarji",
+        "year": "2024",
+        "material": "Cat Tembok",
+        "technique": "",
+        "description": "Mural bergambar pasar terapung Lok Baintan dengan latar belakang matahari terbit.",
+        "address": "Jl. Brigjend H. Hasan Basri",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Pangeran",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5907022,
+          -3.2980249
+        ]
+      },
+      "properties": {
+        "id": "BU-021",
+        "name": "Mural Penari Topeng",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Dua orang penari yang menggunakan topeng. (Tema: Tari topeng).",
+        "address": "UPTD Taman Budaya Prov. Kalsel",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5903348,
+          -3.2974184
+        ]
+      },
+      "properties": {
+        "id": "BU-022",
+        "name": "Mural Belakang Wargasari #012",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat Tembok",
+        "technique": "",
+        "description": "Mural dengan gambar seorang ibu dan dua anaknya sedang memainkan permainan tradisional Badaku/Dakuan.",
+        "address": "Jl. Brigjend H. Hasan Basri",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Pangeran",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5993903,
+          -3.3124242
+        ]
+      },
+      "properties": {
+        "id": "BU-023",
+        "name": "Masjid Bani Arsyadi Sei Jingah",
+        "alternativeName": "Masjid Apung / Masjid Terapung Sungai Jingah",
+        "category": "Bangunan",
+        "creator": "Panitia Pembangunan (Dipimpin oleh H. M. Hawari): Konsep arsitektur baru masjid digagas dan dimatangkan oleh jajaran pengurus zuriat dan kepanitiaan lokal yang diketuai oleh H. M. Hawari. • Inspirasi Desain (Konsep Madinah & Minimalis): Tim perancang modern menerapkan perpaduan gaya arsitektur yang mengadaptasi bentuk Masjid Nabawi di Madinah, Arab Saudi, lalu dikombinasikan dengan sentuhan arsitektur minimalis modern.",
+        "year": "2019",
+        "material": "Kayu ulin, sirap ulin, kayu dengan lapisan cat kuning dna hijau, beton, keramik.",
+        "technique": "",
+        "description": "Masjid terapung pertama di Banjarmasin di tepi Sungai Martapura berarsitektur adaptasi Masjid Nabawi Madinah dengan nuansa hijau-putih dan dermaga tambat kelotok kayu ulin. (Tema: Teologi air masyarakat sungai & nasab Syekh Muhammad Arsyad Al-Banjari).",
+        "address": "J.L. Sei Jingah RT 05 RW 01 No 34",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Surgi Mufti",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5901011,
+          -3.2979947
+        ]
+      },
+      "properties": {
+        "id": "BU-024",
+        "name": "Air Mancur Saung Taman Budaya",
+        "alternativeName": "",
+        "category": "Instalasi Air Mancur",
+        "creator": "",
+        "year": "",
+        "material": "Pipa PVC dan Kayu",
+        "technique": "",
+        "description": "Formasi air mancur dari pipa PVC disertai instalasi alat musik panting di tengah-tengahnya.",
+        "address": "Jl. Brigjend H. Hasan Basri (Kompleks Taman Budaya)",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Pangeran",
+        "accessibility": "Cukup mudah untuk diakses dengan berjalan kaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5900151,
+          -3.2974919
+        ]
+      },
+      "properties": {
+        "id": "BU-025",
+        "name": "Mural Panting",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Seorang seniman memainkan panting dengan seekor burung dilukiskan terbang, dan panting yang difokuskan besar di ujung. (Tema: Seni musik panting).",
+        "address": "UPTD Taman Budaya Prov. Kalsel",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5994764,
+          -3.3123607
+        ]
+      },
+      "properties": {
+        "id": "BU-026",
+        "name": "Makam Mufti Jamaludin Syech Surgi Mufti",
+        "alternativeName": "Makam Surgi Mufti",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "1995",
+        "material": "Kayu ulin, sirap ulin, kayu dengan lapisan cat kuning dan hijau, beton, keramik.",
+        "technique": "Tee/Tenon-Mortise Joints, Octagonal Frame System, Sirap Tumpang, Stilt Foundation",
+        "description": "Bangunan inti segi delapan (octagonal) kuning terang-hijau tua beratap tumpang dua dan kubah kerucut sirap ulin bermahkota pataka putih, interior kayu ulin ekspos dengan 4 makam berkelambu kuning. (Tema: Kemuliaan ilmu, kesakralan adat Banjar, dan harmoni vertikal-horizontal).",
+        "address": "Jalan Sungai Jingah (Kawasan Jalan Mesjid Jami), Kelurahan Surgi Mufti, Kecamatan Banjarmasin Utara, Kota Banjarmasin, Provinsi Kalimantan Selatan, Kode Pos 70122.",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Jingah",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5955269,
+          -3.3070737
+        ]
+      },
+      "properties": {
+        "id": "BU-027",
+        "name": "Masjid Jami Sei Jingah",
+        "alternativeName": "Masjid Jami Banjarmasin atau Masjid Agung Banjarmasin.",
+        "category": "Bangunan",
+        "creator": "Pangeran Sultan Tamjidillah",
+        "year": "1777",
+        "material": "Kayu ulin, kayu jati, beton, keramik, marmer, seng, kaca.",
+        "technique": "Rekayasa Tapak dan Tanah Urukan & Teknik Penimbunan Pasir Pulau Kembang, Sistem Pondasi Cerucuk Tradisional, Soko Guru, sistem purus",
+        "description": "Perpaduan arsitektur vernakular Banjar (atap tumpang lima), Jawa, dan Indische berpalet hijau tua, kuning mentega, dan cokelat kayu ulin. (Tema: 17 soko guru melambangkan 17 rakaat salat fardu, 5 tingkat atap melambangkan rukun Islam/salat lima waktu, 4 kubah samping melambangkan syukur, ikhlas, dan Khulafaur Rasyidin, serta kemandirian umat menolak dana kolonial 1934).",
+        "address": "Jalan Masjid Jami No. 1 (atau No. 40), RT 003 / RW 01, Kelurahan Antasan Kecil Timur, Kecamatan Banjarmasin Utara, Kota Banjarmasin, Provinsi Kalimantan Selatan, Kode Pos 70122.",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Antasan Kecil Timur",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.590559,
+          -3.2979426
+        ]
+      },
+      "properties": {
+        "id": "BU-028",
+        "name": "Mural Gusti Sholihin Hasan",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Pangeran",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5904142,
+          -3.2979235
+        ]
+      },
+      "properties": {
+        "id": "BU-029",
+        "name": "Mural UPTD Taman Budaya",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "",
+        "address": "",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Pangeran",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6090476,
+          -3.3038956
+        ]
+      },
+      "properties": {
+        "id": "BU-030",
+        "name": "Museum Wasaka",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "1810",
+        "material": "Kayu",
+        "technique": "",
+        "description": "Museum berupa bangunan rumah adat Bubungan Tinggi khas Banjarmasin.",
+        "address": "Gang H. Andir, Kampung Kenanga Ulu, Sungai Jingah, Banjarmasin Utara, Banjarmasin",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Jingah",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6091762,
+          -3.3035154
+        ]
+      },
+      "properties": {
+        "id": "BU-032",
+        "name": "RTH Wasaka",
+        "alternativeName": "",
+        "category": "Air Mancur",
+        "creator": "",
+        "year": "",
+        "material": "Beton, Keramik, Batuan",
+        "technique": "",
+        "description": "Ruang terbuka hijau dengan air mancur di tengah-tengah.",
+        "address": "Gang H. Andir, Kampung Kenanga Ulu, Sungai Jingah, Banjarmasin Utara, Banjarmasin",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Jingah",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6035178,
+          -3.3083808
+        ]
+      },
+      "properties": {
+        "id": "BU-033",
+        "name": "Air Mancur Taman Satwa Jahri Saleh",
+        "alternativeName": "",
+        "category": "Air Mancur",
+        "creator": "",
+        "year": "",
+        "material": "Beton",
+        "technique": "",
+        "description": "Air mancur dengan cat warna warni.",
+        "address": "Jl. Jahri Saleh",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Jingah",
+        "accessibility": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6036352,
+          -3.3083465
+        ]
+      },
+      "properties": {
+        "id": "BU-036",
+        "name": "Rusa dan Harimau",
+        "alternativeName": "",
+        "category": "Instalasi",
+        "creator": "",
+        "year": "",
+        "material": "Beton",
+        "technique": "",
+        "description": "Rusa yang tidak sadar sedang ditatap harimau putih. (Tema: Rantai makanan).",
+        "address": "Taman Satwa & Edukasi Jahri Saleh",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Jingah",
+        "accessibility": "Dapat dilihat secara umum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6002941,
+          -3.3134414
+        ]
+      },
+      "properties": {
+        "id": "BU-038",
+        "name": "Rumah Adat Bangun Gudang",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "1925",
+        "material": "",
+        "technique": "",
+        "description": "Rumah berwarna krim dengan jendela berarsitektur timbul ke luar dan pintu menjorok ke dalam melalui panggung kecil. (Tema: Rumah adat Banjar).",
+        "address": "No 8llll",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Surgi Mufti",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5970187,
+          -3.3058219
+        ]
+      },
+      "properties": {
+        "id": "BU-039",
+        "name": "Makam Pangeran Antasari",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "1958",
+        "material": "",
+        "technique": "",
+        "description": "Gedung berwarna kuning dan putih dengan atap hijau, ukiran kayu Banjar lawas menghiasi bordir atap, terlihat beberapa makam di dalam. (Tema: Kompleks pemakaman pahlawan Pangeran Antasari, keluarga, dan sahabat).",
+        "address": "Jl. Malkon Temon",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Surgi Mufti",
+        "accessibility": "Mudah tapi tidak untuk pengguna alat mobilitas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5895283,
+          -3.302155
+        ]
+      },
+      "properties": {
+        "id": "BU-040",
+        "name": "Tugu Jam",
+        "alternativeName": "",
+        "category": "Tugu Instalasi",
+        "creator": "",
+        "year": "1992",
+        "material": "Keramik, beton, mekanisme jam",
+        "technique": "",
+        "description": "Tugu jam dengan badan yang dihiasi keramik putih dan biru.",
+        "address": "Jl H. Hasan Basry",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Pangeran",
+        "accessibility": "Mudah dilihat siapapun yang lewat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5905395,
+          -3.2977507
+        ]
+      },
+      "properties": {
+        "id": "BU-041",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Sulit untuk dipahami karena tertutup semak belukar.",
+        "address": "UPTD Taman Budaya Prov. Kalsel",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Sulit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.590601,
+          -3.2975266
+        ]
+      },
+      "properties": {
+        "id": "BU-042",
+        "name": "Mural Bausung Pengantin",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Sepasang pengantin yang sedang melaksanakan prosesi bausung. (Tema: Tradisi pernikahan Banjar).",
+        "address": "UPTD Taman Budaya Prov. Kalsel",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6091293,
+          -3.3027247
+        ]
+      },
+      "properties": {
+        "id": "BU-043",
+        "name": "Mural Futsal",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Lukisan tiga orang sedang menikmati main futsal.",
+        "address": "Jl Pangeran Hidayatullah No 19",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Jingah",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6091321,
+          -3.3033029
+        ]
+      },
+      "properties": {
+        "id": "BU-044",
+        "name": "Mural Kolong Jembatan",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "",
+        "material": "Cat",
+        "technique": "Lukis",
+        "description": "Mural dengan berbagai bentuk berwarna biru dan pink menyerupai batu yang ditata menjadi sebuah bangunan.",
+        "address": "Jl Sungai Jingah",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Jingah",
+        "accessibility": "Sulit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6090661,
+          -3.3036628
+        ]
+      },
+      "properties": {
+        "id": "BU-045",
+        "name": "Mural Keluarga Berencana",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "",
+        "material": "Cat",
+        "technique": "Stencil / Cetak jadi",
+        "description": "Ajakan KB di atas corak sasirangan.",
+        "address": "Jl Sungai Jingah",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Jingah",
+        "accessibility": "Sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6093287,
+          -3.3036042
+        ]
+      },
+      "properties": {
+        "id": "BU-046",
+        "name": "Mural Ajakan Keluarga Berencana (KB)",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "",
+        "material": "Cat",
+        "technique": "Stencil / Cetak jadi",
+        "description": "Ajakan untuk KB di atas corak sasirangan.",
+        "address": "Jl Sungai Jingah",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Jingah",
+        "accessibility": "Sedang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6090063,
+          -3.3036679
+        ]
+      },
+      "properties": {
+        "id": "BU-047",
+        "name": "Diorama Pandai Besi",
+        "alternativeName": "",
+        "category": "Instalasi",
+        "creator": "",
+        "year": "",
+        "material": "",
+        "technique": "",
+        "description": "2 patung orang pandai besi sedang menempa dan seorang petugas menyiapkan berbagai senjata api.",
+        "address": "Museum WASAKA, Jl Kampung Kenanga",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Jingah",
+        "accessibility": "Sedang, jalan memasuki area ini akan sulit bagi seseorang dengan bantuan mobilitas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5900024,
+          -3.298162
+        ]
+      },
+      "properties": {
+        "id": "BU-048",
+        "name": "Wayang Pandu Lapas",
+        "alternativeName": "",
+        "category": "Instalasi",
+        "creator": "Panginangan Banjar",
+        "year": "",
+        "material": "Besi",
+        "technique": "",
+        "description": "Instalasi terbuat dari besi yang menyerupai wayang Pandu Lapas dalam ukuran jumbo. (Tema: Lakon pancar wayang purwa Banjar).",
+        "address": "UPTD Taman Budaya Prov. Kalsel",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Mudah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5898026,
+          -3.2972887
+        ]
+      },
+      "properties": {
+        "id": "BU-049",
+        "name": "",
+        "alternativeName": "",
+        "category": "Mural",
+        "creator": "",
+        "year": "2024",
+        "material": "Cat tembok",
+        "technique": "Lukis",
+        "description": "Campuran beberapa visual tradisi Banjar dengan ruang negatif membentuk persegi panjang.",
+        "address": "UPTD Taman Budaya Prov. Kalsel",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Sedikit sulit karena sekilas tidak terlihat dari gerbang dan jalan ditumbuhi tanaman"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5904966,
+          -3.2983181
+        ]
+      },
+      "properties": {
+        "id": "BU-057",
+        "name": "Panggung terbuka",
+        "alternativeName": "",
+        "category": "Bangunan",
+        "creator": "",
+        "year": "1982",
+        "material": "Kayu ulin/keras, genteng metal, lisplang ukir kuning keemasan.",
+        "technique": "Struktur kolom dan rangka atap kayu dengan lisplang ukiran tatah surut.",
+        "description": "Struktur panggung lama berukuran 1 0 × 7 m di bagian belakang Panggung Terbuka Bakhtiar Sanderta dengan atap pelana lebar berlisplang ukiran kuning keemasan. (Tema: Cikal bakal pentas terbuka Taman Budaya Kalsel).",
+        "address": "Jalan Brigjen H. Hasan Basri Nomor 1–2, Kelurahan Pangeran / Sungai Miai (Kawasan Kayutangi), Kecamatan Banjarmasin Utara, Kota Banjarmasin, Kalimantan Selatan 70123.",
+        "district": "Banjarmasin Utara",
+        "subdistrict": "Sungai Miai",
+        "accessibility": "Mudah"
+      }
+    }
+  ]
+}
